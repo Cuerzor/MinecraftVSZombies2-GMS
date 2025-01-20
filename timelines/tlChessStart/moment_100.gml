@@ -1,0 +1,1 @@
+audio_play_sound(sndChessHeroStartDrop,10,0);

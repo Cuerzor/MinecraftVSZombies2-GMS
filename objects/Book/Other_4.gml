@@ -1,0 +1,6 @@
+music_play(mscChoosing)
+button_create(160,160,Button3,id,0,4,"查看其他",roomOtherAlmanac,0)
+button_create(160,384,Button3,id,0,4,"查看器械",roomWeaponAlmanac,0)
+button_create(448,384,Button3,id,0,4,"查看怪物",roomZombieAlmanac,0)
+button_create(448,160,Button3,id,0,4,"查看人物",roomCharacterAlmanac,0)
+button_create(304,544,Button3,id,0,4,"返回",global.Back,0)

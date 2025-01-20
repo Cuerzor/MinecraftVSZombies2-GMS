@@ -1,0 +1,7 @@
+image_a=image_angle
+FIleg_a=FIleg_angle
+FOleg_a=FOleg_angle
+HIleg_a=HIleg_angle
+HOleg_a=HOleg_angle
+head_a=head_angle
+neck_a=neck_angle

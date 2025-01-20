@@ -1,0 +1,30 @@
+{
+    "id": "3ee6121d-f07a-45a2-98e5-19e200359aef",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "3ee6121d-f07a-45a2-98e5-19e200359aef",
+    "children": [
+        "224ee723-a81b-4e6a-87b4-36565158c044",
+        "93c671be-b9d7-4959-9e31-96b98a5c4bc0",
+        "0514329a-7e67-401f-b4eb-6071f1eab218",
+        "08bb70db-f78b-44c2-8fb6-f69b91f3182b",
+        "70d94fed-e25e-4050-b1ec-8667c57ab3f0",
+        "0b6b3085-7997-4532-a8c5-7e19081687ba",
+        "5cfa6065-c33b-4fd3-a52f-0409aecf64a0",
+        "d5527f5b-3402-400c-932c-69b145ff033f",
+        "b8a6e034-7982-434e-9aa8-05fe157cd1d1",
+        "46063ce7-8d86-4592-af3e-d1bbf8733cee",
+        "cefe9efd-cce8-4f54-8c02-08bc5c0e6a05",
+        "8d3f2f4f-ba9f-46e6-96c0-1b885e0ecbd9",
+        "e89b97cf-62c4-48e2-ba81-04225c0d3efb",
+        "96baf884-92ab-40de-9137-82f69a5b5a9e",
+        "e046068a-d0f9-48ba-a20f-1027b857dc0d",
+        "67442b26-8ccf-4dc9-bd1a-8abdbefd9489",
+        "78bf63cf-5ff3-4a71-b3dd-270b6b59db94",
+        "d04c9cfe-6ea6-4315-b6db-d2a13cdaf6cd"
+    ],
+    "filterType": "GMScript",
+    "folderName": "RumourCrusher",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

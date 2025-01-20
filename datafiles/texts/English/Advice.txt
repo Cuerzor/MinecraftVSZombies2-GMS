@@ -1,0 +1,104 @@
+[ADVICE_TUTORIAL_01]
+Left click a weapon card to choose a weapon!
+
+[ADVICE_TUTORIAL_02]
+Click the lawn to place a weapon!
+
+[ADVICE_TUTORIAL_03]
+Good job!
+
+[ADVICE_TUTORIAL_04]
+Click redstones to collect mechanical energy!
+
+[ADVICE_TUTORIAL_05]
+Collect enough ME to place weapons on!
+
+[ADVICE_TUTORIAL_06]
+Beat zombie with your dispenser!
+
+[ADVICE_TUTORIAL_07]
+Well done!
+
+[ADVICE_TUTORIAL_08]
+Click the furnace and place it!
+
+[ADVICE_TUTORIAL_09]
+Furnaces can provide you additional redstones!
+
+[ADVICE_TUTORIAL_10]
+The more furnaces you have, the faster your building speed is!
+
+[ADVICE_TUTORIAL_11]
+Pleace at least three furnaces on!
+
+[ADVICE_TUTORIAL_12]
+Block zombie with Obsidians!
+
+[ADVICE_TUTORIAL_13]
+Good job!
+
+[ADVICE_TUTORIAL_14]
+Mine TNTs can blow up enemies after arming itself!
+
+[ADVICE_TUTORIAL_15]
+Blow up the iron helmeted zombie with Mine TNT!
+
+[ADVICE_TUTORIAL_16]
+Good job!
+
+[ADVICE_TUTORIAL_17]
+At last, the pickaxe can dig out placed weapons!
+
+[ADVICE_TUTORIAL_18]
+Try to dig out all weapons!
+
+[ADVICE_MONEY_01]
+Click to collect money!
+
+[ADVICE_MONEY_02]
+Collect more money to get coooool stuffs!
+
+[ADVICE_MAGICBEAN_01]
+Click the magicandy!
+
+[ADVICE_MAGICBEAN_02]
+Click the dispenser!
+
+[ADVICE_MAGICBEAN_03]
+Well done!
+
+[ADVICE_MAGICBEAN_04]
+Killing green monsters can get magicandies!
+
+[ADVICE_MAGICBEAN_05]
+Click to collect the magicandy!
+
+[ADVICE_MAGICBEAN_06]
+Now beat the iron helmeted zombie!
+
+[ADVICE_DRIVE]
+Drive TNT when this zombie is near it!
+
+[ADVICE_WEAPON_REFRESH]
+This weapon requires a few seconds to reload
+
+[ADVICE_CANT_AFFORD_WEAPON]
+You have not enough ME!
+
+[ADVICE_PUT_LILYPAD]
+Place a lilypad first
+
+[ADVICE_CANT_PUT_ON_WATER]
+You can't place {WEAPON_NAME} on water
+
+[ADVICE_CANT_PUT_ON_LAND]
+You can't place {WEAPON_NAME} on land
+
+[ADVICE_ONLY_ON_BASE]
+You can only place {WEAPON_NAME} on a {BASE_NAME}
+
+[ADVICE_PUT_ON_SLEEPABLE_WEAPON]
+You can only place {WEAPON_NAME} on a weapon which can sleep
+
+[ADVICE_UNLOCK_MINIGAME]
+You unlocked the Minigames!

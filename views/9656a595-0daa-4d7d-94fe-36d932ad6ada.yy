@@ -1,0 +1,33 @@
+{
+    "id": "9656a595-0daa-4d7d-94fe-36d932ad6ada",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "9656a595-0daa-4d7d-94fe-36d932ad6ada",
+    "children": [
+        "89cc02da-63ec-4eae-80d0-03c583dc2089",
+        "4feb4d17-a925-45d5-9832-c673d80d3440",
+        "0250910d-e6d0-4e61-85d9-0e45c7c05c6f",
+        "4e29eda4-9775-4fc5-b55a-5aad09a928c7",
+        "cc4dc781-2c9d-4c7a-87b1-6d1b8a023891",
+        "fa02038d-4728-4056-ab57-3eb2d1c9608b",
+        "ad9dbd67-4720-490a-90a8-1dcbf43f131f",
+        "85d72a3f-d1ba-49a3-9dff-8331c02ff237",
+        "4b306059-0f64-4e7a-8ac9-a7fc344a5790",
+        "fced38a4-bd82-43e2-9f01-27aaef87ba2b",
+        "70386d08-cf9f-4cfd-b7a8-ec8812b0f7c9",
+        "1eedde4d-d4dc-40b0-8c01-f11ff6611260",
+        "c35c6473-19bb-4973-b488-db2bc36bbe62",
+        "a52551ea-64d1-4e26-832d-49352fe368ae",
+        "cfafa07d-16a3-4bb6-b0d9-fa44dae4b08a",
+        "2d82018c-1e5c-4456-aca5-15092c8ac4cf",
+        "f650994d-3b70-421d-9c11-ec947a759618",
+        "b1e1a4e7-a5d4-4644-b7ee-9a07ff0ce170",
+        "809981a1-3f25-4a7e-a1c3-99bf6032fd97",
+        "35a4b5ad-2cc2-48d4-8eb1-cf0e59018b22",
+        "5e6a6168-76fa-4552-84a1-b1e3a0ea8569"
+    ],
+    "filterType": "GMSprite",
+    "folderName": "Giant",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

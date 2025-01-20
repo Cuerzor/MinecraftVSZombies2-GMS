@@ -1,0 +1,30 @@
+{
+    "id": "d5dfd97a-bfbe-4ea1-be9c-d04483b8bf08",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "d5dfd97a-bfbe-4ea1-be9c-d04483b8bf08",
+    "children": [
+        "0628725f-ea45-4279-bb9d-5175442984a1",
+        "01d8e56d-1890-423b-a243-c3f3d7e559ea",
+        "860e9434-3db1-4498-a46c-b690534fb8a7",
+        "0b4af364-b808-44e1-a80b-a21acd537f6b",
+        "9b808ddb-3ef5-4545-b711-6d3407fbf1ed",
+        "b9a23166-6aee-4af2-811e-92bdc2b8175a",
+        "73dbc084-47c0-4fe8-bf28-1f5e7e57c136",
+        "7407671a-4b72-4e49-a007-6f65d649d7c9",
+        "6a4187b6-9e5c-42b4-95f6-97f09944f6ec",
+        "b57f06e7-7fef-4fac-9b63-7f604e1493dc",
+        "e5709dea-0f77-461b-b2f3-f8f888dce447",
+        "bfd1a063-1de9-4140-8063-7c60a4f270cb",
+        "304bda1a-b210-496b-8d80-0e527c6fd3c3",
+        "7e0c3097-066b-4dff-bc27-6d2249fc1644",
+        "d373fdbc-248c-47b1-b788-93ed6efc64e2",
+        "08291adf-57ef-44ac-b148-f4c7c2707784",
+        "e26a4873-dc1a-49ce-83e2-d49525c1fc18",
+        "8868ba9c-77be-4d84-acc0-6799f341b87f"
+    ],
+    "filterType": "GMSprite",
+    "folderName": "Sekibanki",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

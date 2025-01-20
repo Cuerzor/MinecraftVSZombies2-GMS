@@ -1,0 +1,1071 @@
+[DISPENSER]
+Dispenser
+
+[DISPENSER_TOOLTIP]
+Shoot arrows at the enemy
+
+[FURNACE]
+Furnace
+
+[FURNACE_TOOLTIP]
+Gives you additional redstones
+
+[OBSIDIAN]
+Obsidian
+
+[OBSIDIAN_TOOLTIP]
+Block off enemies and protects your other weapons
+
+[MINE_TNT]
+Mine TNT
+
+[MINE_TNT_TOOLTIP]
+Explodes on contact,but takes time to arm itself
+
+[SMALL_DISPENSER]
+Small Dispenser
+
+[SMALL_DISPENSER_TOOLTIP]
+Shoot short-ranged snowball at the enemy
+
+[MOONLIGHT_SENSOR]
+Moonlight Sensor
+
+[MOONLIGHT_SENSOR_TOOLTIP]
+Provides lesser ME automatically
+
+[GLOWSTONE]
+Glowstone
+
+[GLOWSTONE_TOOLTIP]
+Light up an area, can detect ghosts, guard weapons from the revolting and dispel the mist
+
+[IMPISTON]
+Impiston
+
+[IMPISTON_TOOLTIP]
+Push enemies back for a distance, but takes time to recovery
+
+[TNT]
+TNT
+
+[TNT_TOOLTIP]
+Blow up all enemies in an area after being drived
+
+[SOUL_FORGE]
+Soul Forge
+
+[SOUL_FORGE_TOOLTIP]
+Shoot divisive fireballs
+
+[SILVENSER]
+Silvenser
+
+[SILVENSER_TOOLTIP]
+Shoot knifes that can slice fleshes, but is helpless for hard things
+
+[MAGICHEST]
+Magichest
+
+[MAGICHEST_TOOLTIP]
+Swallow an enemy, then changes into a magic bean
+
+[LILY_PAD]
+Lily Pad
+
+[LILY_PAD_TOOLTIP]
+Lets you plant non-aquatic weapons on water
+
+[DRIVENSER]
+Drivenser
+
+[DRIVENSER_TOOLTIP]
+Is stackable, increase the number of shooting arrows after stacked
+
+[GRAVITY_BLOCK]
+Gravity Block
+
+[GRAVITY_BLOCK_TOOLTIP]
+Increases the gravity of objects above it
+
+[VORTEX_HOPPER]
+Vortex Hopper
+
+[VORTEX_HOPPER_TOOLTIP]
+Pulls nearby enemies into the water
+
+[PISTENSER]
+Pistenser
+
+[PISTENSER_TOOLTIP]
+Can stretch itself to attack at enemies in the air
+
+[TOTENSER]
+Totenser
+
+[TOTENSER_TOOLTIP]
+Shoot darts of weakness and burn enemies
+
+[DREAM_CRYSTAL]
+Dream Crystal
+
+[DREAM_CRYSTAL_TOOLTIP]
+A selfremediable Obstacle
+
+[DREAM_SILK]
+Dream Silk
+
+[DREAM_SILK_TOOLTIP]
+Let a weapon fall asleep, creates a magic bean after it wakes up
+
+[WOODEN_DROPPER]
+Wooden Dropper
+
+[WOODEN_DROPPER_TOOLTIP]
+Pops up a rolling wooden ball
+
+[SPIKE_BLOCK]
+Spike Block
+
+[SPIKE_BLOCK_TOOLTIP]
+Hurts enemies that step on it
+
+[STONE_DROPPER]
+Stone Dropper
+
+[STONE_DROPPER_TOOLTIP]
+Pops up a cobble or a boulder
+
+[SNIPENSER]
+Snipenser
+
+[SNIPENSER_TOOLTIP]
+Shoot sniper arrows at the nearest enemy
+
+[SNIPENSER]
+Thunder Drum
+
+[SNIPENSER_TOOLTIP]
+Changes the row of enemies stand on the ground
+
+[ANTI_GRAVITY_BLOCK]
+Anti-Gravity Block
+
+[ANTI_GRAVITY_BLOCK_TOOLTIP]
+Blow off the armor of enemies that step on it
+
+[ZOMBIE]
+Zombie
+
+[LEATHER_HAT_ZOMBIE]
+Leather Hat Zombie
+
+[IRON_HELMETED_ZOMBIE]
+Iron Helmeted Zombie
+
+[FLAG_ZOMBIE]
+Flag Zombie
+
+[SKELETON]
+Skeleton
+
+[GHOST]
+Ghost
+
+[GARGOYLE]
+Gargoyle
+
+[MUMMY]
+Mummy
+
+[WEREWOLF]
+Werewolf
+
+[SPIDER]
+Spider
+
+[CAVE_SPIDER]
+Cave Spider
+
+[GHAST]
+Ghast
+
+[MOTHER_TERROR]
+Mother Terror
+
+[PARASITE_TERROR]
+Parasite Terror
+
+[REVERSER]
+Reverser
+
+[BERSERKER]
+Berserker
+
+[DULLAHAN]
+Dullahan
+
+[HELL_CHARIOT]
+Hell Chariot
+
+[ANUBISAND]
+Anubisand
+
+[FURNACE_MINECART]
+Furnace Minecart
+
+[MINE]
+Mine
+
+[VILLAGER]
+Crazy Villager
+
+[PUMPKIN_WAGON]
+Pumpkin Wagon
+
+[ORANT]
+Orant
+
+[MAGICANDY]
+Magicandy
+
+[COFFIN]
+Coffin
+
+[COFFIN_LID_ZOMBIE]
+Coffin Lid Zombie
+
+[ALMANAC]
+Almanac
+
+[FRANKENSTEIN]
+Frankenstein
+
+[DREAM_KEY]
+Dream Key
+
+[NYAN_CAT]
+Nyan Cat
+
+[BOAT_ZOMBIE]
+Boat Zombie
+
+[LUCID_DREAM]
+Lucid Dream
+
+[DOREMY_SWEET]
+Doremy·Sweet
+
+[BLOCK_INCIDENT]
+Block Incident
+
+[BLINDNESS]
+Blindness
+
+[ENDER_CHEST]
+Ender Chest
+
+[NYANGHTMARE_CAT]
+Nyanghtmare Cat
+
+[NIGHTMARE]
+Nightmare
+
+[TOKIKO]
+Tokiko
+
+[MISSING_OF_RINNOSUKE]
+Missing of Rinnosuke
+
+[HORIWAKA_RAIKO]
+Horiwaka Raiko
+
+[SKULL_CHARIOT]
+Skull Chariot
+
+[UCHIDENOKODUCHI]
+Uchidenokoduchi
+
+[REVERSE_SATELLITE]
+Reverse Satellite
+
+[DISPENSER_DESCRIPTION]
+发射器是你的第一道防线，它们发射箭来
+保卫你的房子。
+
+伤害：中等
+
+“有人问我为什么我能不需要红石就能发
+射箭，还有人问我为什么我能发射无数的
+箭。”发射器顿了一顿，“第一，我的栅
+栏连着一个脉冲，第二，我内部的弓附有
+耐久450和无限I。啥？你问我为啥会说话
+？”
+
+[FURNACE_DESCRIPTION]
+熔炉能为你提供额外的红石。
+
+提供机械能：中等
+
+
+有人闲得慌在它下面安装了一个连着矿场
+的投掷器。哦，这个矿场是靠地热能的。
+
+[OBSIDIAN_DESCRIPTION]
+黑曜石的强力装甲能够抵御僵尸的攻击。
+
+生命：高
+
+听说把黑曜石摆成地狱门的形状再放一个
+熔炉有惊喜。不如试试看？
+
+
+
+
+
+
+
+
+
+
+
+
+
+恭喜你被耍了
+
+[MINE_TNT_DESCRIPTION]
+地雷TNT在一定时间的装填后能够炸飞接
+近的僵尸。
+
+伤害：极高
+
+地雷TNT为什么需要时间来填装？这的确
+是个千古难题。如果它能瞬间出来的话那
+还怕什么呢？但在它看来，这件事挺正常
+的。用它的话来说，就是“老子在睡觉！”
+    
+[SMALL_DISPENSER_DESCRIPTION]
+小型发射器能发射短距离的雪球。
+
+伤害：中等
+白天失效
+
+雪球里包着石头，别问了。
+
+[MOONLIGHT_SENSOR_DESCRIPTION]
+月光传感器可以在晚上提供机械能
+
+提供机械能：中等偏高
+白天失效
+
+有时候你们也许很好奇为什么为什么一开
+始它不是日光传感器，我也可以告诉你：
+其实月光传感只是它的兼职，只不过它太
+喜欢这份工作了。
+
+[GLOWSTONE_DESCRIPTION]
+萤石发出的光芒能驱散迷雾和发现幽灵。
+
+上帝说：要有光，所以诞生了火把。上帝
+说：要有固态光，所以诞生了萤石。上帝
+说：要有可开关的固态光，所以诞生了红
+石灯。上帝说：好吧我编不下去了。
+
+[IMPISTON_DESCRIPTION]
+冲击活塞能将怪物击退后三格并能击碎石
+质物品，但具有一定的冷却时间。
+
+攻击：高
+
+冲击活塞不爱与其他人打交道，因为他总
+是喜欢将别人从自己身边弹开。他不喜欢
+朋友，真的，他自己也不需要。因为在他
+的心中，只有依靠自己才能完全将自己的
+力量完全爆发出来。
+
+[TNT_DESCRIPTION]
+TNT在驱动后能炸死周围的敌人。
+
+伤害：极高
+
+TNT需要火药来合成，但是现实中TNT和火
+药没有半毛钱关系。为什么呢？我也不知
+道。
+
+[SOUL_FORGE_DESCRIPTION]
+灵魂熔炉能够发射能够分裂三次的火弹。
+
+伤害：较高
+特点：烧毁绷带并重创木乃伊，但对于石
+头无能为力。
+白天失效
+
+灵魂熔炉曾经也是个异性恋，他的女朋友
+是熔炉，但自从她跟了发射器以后就开始
+FFF了。
+
+[SILVENSER_DESCRIPTION]
+银质发射器能发射切割肉体的飞刀。
+
+伤害：中
+特点：重创血肉之躯及害怕银器的魔物，
+但无法伤害坚硬的物体
+
+银质发射器是个JOJO迷，飞刀则是他最擅
+长的把戏。他喜欢JOJO里面的各种台词、
+各种替身。有时候他也会模仿里面的姿势
+——尽管他没有手。
+
+[MAGICHEST_DESCRIPTION]
+魔术箱在吞掉前面的僵尸后会变成一个能
+量豆。
+
+魔术箱曾经在戏班子里学过一点魔术。后
+来它入了东方，便开始以克劳恩皮斯为本
+命。他穿上了克劳恩皮斯的衣服，自己也
+变得像个小丑一样。当然他最近准备想向
+幽幽子学习，于是变成了这副样子。
+
+[LILY_PAD_DESCRIPTION]
+睡莲允许你在水上放置器械。
+
+只能放在水上
+
+“不要叫我‘莉莉胸垫’！”
+
+[DRIVENSER_DESCRIPTION]
+在一个驱动发射器上再放置一个驱动发射
+器能够增加驱动发射器每次发射的箭数。
+
+特点：只能升级四次
+
+驱动发射器是个技术宅，同时它还懂得电
+脑驱动的装配、各种软件、硬件的性能以
+及编程语言等信息技术。最近他想自己编
+程一个游戏来还原这场与僵尸之间的战争
+，但有人已经抢先了。
+
+[GRAVITY_BLOCK_DESCRIPTION]
+重力方块能够降低上方子弹的高度并能让
+它上面的蜘蛛爬不上防御体系。
+
+特点：不会被僵尸摧毁
+
+从前重力方块坐在一个苹果树下，突然一
+个苹果掉到了它头上，然后它陷进了地里
+——那是个金苹果。
+
+[VORTEX_HOPPER_DESCRIPTION]
+漩涡漏斗在旋转时会把接近它的所有僵尸
+拖入水底。
+
+只能放在水上
+
+漩涡漏斗是键山雏的大Fans，因此它常常
+喜欢学着像她一样旋转。它最喜欢的一首
+歌是《旋转吧，雪月花》……说起来……
+它常常被当作陀螺抽……
+
+[PISTENSER_DESCRIPTION]
+活塞发射器能够伸长自己来攻击高处的敌
+人。
+
+特点：能够攻击高处的敌人
+
+活塞发射器曾经有一段不光彩的历史，那
+时候他的头顶有个绿色的斑，于是他的朋
+友就嘲笑他是绿帽子。现在他把那一块换
+成了针刺球的发射口，顺便开了一下脑洞。
+他一直很满意这个头型，直到他有一天被
+水淹没……
+
+[TOTENSER_DESCRIPTION]
+图腾发射器在发射飞镖的同时还会喷火烧
+伤近处的敌人。
+
+特点：飞镖上的箭毒会让僵尸肌肉松弛，
+降低攻击力
+
+图腾发射器是一位来自印第安部落的老兄
+……或者说是“它们”。它们兄弟两个目
+前在一个马戏团进行杂耍，上面的那个射
+出的飞镖能准确的命中495米以外女仆头
+上的苹果树上的猴子，下面的那位经常把
+对面的火圈里的狮子烤熟……最近它们又
+在开始庆祝什么“窝舞安曲安布回印第安
+宇”节日……
+
+[DREAM_CRYSTAL_DESCRIPTION]
+梦境结晶会慢慢地恢复自己的生命。
+
+特点：能够自我修复
+
+梦境结晶是长在梦境世界的一种水晶。据
+说把它带回现实世界就能够长生不老。不
+过并不是所有人都能带回来这东西的，据
+我所知，得到它的只有一个中国人。
+
+[DREAM_SILK_DESCRIPTION]
+美梦丝能够让一个器械陷入沉睡，醒来后
+出现一个清明梦。
+
+特点：一次性使用
+
+美梦丝是个睡货，它每天睁开眼睛做的第
+一件事就是睡觉。瞧瞧它睡的，把自己的
+冷却时间也给睡长了。
+
+[WOODEN_DROPPER_DESCRIPTION]
+木球发射器能够弹射出滚动的木球。
+
+特点：能够攻击到低处的怪物
+
+木球投掷器喜爱足球，他曾多次在足球场
+上当发球器。虽然不少次他都被当成球踢
+进球门。
+
+[SPIKE_BLOCK_DESCRIPTION]
+尖刺方块能够扎伤在它上面行走的怪物。
+
+特点：不会被一般怪物攻击到
+
+尖刺方块最近干起了针灸的工作，生意还
+挺不错的。他个人也很喜欢这个工作，就
+算在睡觉的时候也在想着这方面的事。用
+他的话来说就是：“吾好梦中扎人。”
+
+[STONE_DROPPER_DESCRIPTION]
+Stone dropper can pop up a small
+cobble, or sometimes a boulder.
+
+Feature: have a chance to pop up a 
+knock-back and divisive boulder
+
+Stone dropper is a fan of Terraria.
+He can find the location of boulder
+traps precisely and quickly every 
+time he goes into the mine. Oh, by 
+the way, he once killed the WOF with
+boulders.
+
+Appendix:
+It has nothing to do with Koishi.
+
+[THUNDER_DRUM_DESCRIPTION]
+Thunder Drum will knock back all 
+enemies on the ground
+ and warp their
+row when be drived, but there is a 
+reloading time after using.
+
+Feature:Invaild for floating enemies 
+or enemies in water 
+
+Thunder Drum is the envy of Horikawa 
+Raiko, and he hopes to become a 
+tsukumogami like her, and begin his 
+life. But he doesn't know the RPC 
+has been founded.
+
+[SNIPENSER_DESCRIPTION]
+狙击发射器能够全方位发射高速箭。
+
+特点：全方位射击
+
+狙击发射器酷爱玩FPS类游戏，它最擅长
+用的英雄是安娜，最喜欢的一把枪是AWP。
+村民曾夸它是“八百里开外一枪干掉僵尸
+的狙击手”……最后一条只不过是胡诌罢
+了。
+
+[ANTI_GRAVITY_BLOCK_DESCRIPTION]
+反重力方块能够吹飞上方怪物的装备。
+
+特点：不会被僵尸攻击到
+
+反重力方块从来不在雨天出门，因为它出
+门就要挨雷劈。听说它曾经有个朋友，是
+个雨伞，不过现在貌似被一个叫做SCP的
+组织收养了。
+
+
+[ZOMBIE_DESCRIPTION]
+僵尸会在死掉之前一直冲向你的脑子。
+
+耐久：中等
+速度：中等
+
+在上一次尸界大战失败后，僵尸在墙角里
+做了三天三夜的反省。后来他开始锻炼自
+己，想让自己变得更强以吃到更多的脑子。
+现在的他看起来……好吧还是没变。
+
+[LEATHER_HAT_ZOMBIE_DESCRIPTION]
+皮帽僵尸拥有能抵抗子弹的皮帽护甲。
+
+耐久：高
+速度：中等
+
+随着时代的发展，皮帽已经逐渐淡出了人
+们的视线。但仍有一些僵尸在坚守着皮帽。
+当问及为什么时，他们总会说：“玩个游
+戏还BB啥！”
+
+[IRON_HELMETED_ZOMBIE_DESCRIPTION]
+铁盔僵尸的铁盔给他提供了极高的防护。
+
+耐久：极高
+
+戴着铁盔的僵尸好像是生前是个战士一样
+，其实不是，它只是比较有智商而已。
+
+[FLAG_ZOMBIE_DESCRIPTION]
+摇旗僵尸的出现标志着一大波怪物的到来。
+
+耐久：中等
+
+当他被授予旗帜时，他感到无比的荣幸和
+骄傲。他觉得自己作为僵尸的领导拥有至
+高无上的地位，便无时无刻不飘飘然。然
+而他不知道他的背后有多少人在嘲笑他是
+个肉盾。
+
+[SKELETON_DESCRIPTION]
+骷髅能够在前线朝你的器械射击。
+
+耐久：中等
+箭矢伤害：高
+特点：无法射中并无视低矮器械
+
+骷髅一族拥有着很高的箭术造诣。我曾亲
+眼看见一只骷髅射中一头熟睡的狼，没射
+死，倒射醒了。
+
+[GHOST_DESCRIPTION]
+幽灵能够在隐身的情况下穿过你的器械和
+子弹。
+耐久：中等
+特点：隐形状态下无视器械和子弹
+弱点：被光照到时会失去隐身效果
+
+当你走夜路时听到有人喊你的名字，千万
+别回头，不然就会有幽灵——被你吓死了。
+    
+[GARGOYLE_DESCRIPTION]
+石像鬼能够将碰到的石棺变为另一个石像
+鬼。
+
+耐久：极高
+弱点：冲击活塞
+
+“JOJO我不做人啦！”“你TM本来就不是
+人好么！”
+
+[MUMMY_DESCRIPTION]
+木乃伊能够发射绷带缠住你的器械。
+
+耐久：较高
+弱点：灵魂熔炉
+
+那是未来的一个时代。在这个时代，星球
+旅行在全宇宙都非常流行，同时人们狂热
+的迷上了绷带。现在你所看见的就是那些
+家伙们。
+
+[WEREWOLF_DESCRIPTION]
+狼人会在受重创后暴走变成狼。
+
+耐久：高
+特点：半血后变成狼，速度和攻击力提升
+弱点：银质发射器
+
+狼人不是由人变来的，它们只是成精了而
+已。
+
+[SPIDER_DESCRIPTION]
+蜘蛛能够爬过你的防御体系。
+
+耐久：中低
+速度：快
+特点：能够爬过防御性器械
+
+As everyone knows,蜘蛛非常like上网。
+他有一个user名叫“四百大妈”，并且热
+爱网上的everything.However,当他的帖
+子被delete的时候，总是会刷屏般的ask：
+“帖子究竟去哪儿了？”
+
+[CAVE_SPIDER_DESCRIPTION]
+洞穴蜘蛛不能爬过器械，但是可以游泳。
+
+耐久：低
+速度：快
+特点：不会被一般高度的子弹打中
+
+洞穴蜘蛛和蜘蛛是一对哥俩，他们喜欢爬
+山涉水，遇见山就哥哥背着弟弟爬，遇见
+水就弟弟带着哥哥游。当它们终于到达目
+的地时，才发现他们不知道自己在哪儿了。
+
+[GHAST_DESCRIPTION]
+恶魂能够飞在天上并对你的器械进行轰炸。
+
+耐久：低
+速度：中等
+特点：不会被一般高度的子弹打中
+
+################公告#################
+·本地狱生物展览馆收录各种样式的地狱
+生物，包括恶魂、僵尸猪人（缺货）、
+凋灵骷髅等。
+·禁止以一切方式触摸地狱生物
+·禁止拍照
+·禁止向恶魂投食钻石头盔
+
+[MOTHER_TERROR_DESCRIPTION]
+恐怖之母会将它的卵产到怪物的血肉之躯
+里。
+
+耐久：中等
+速度：快
+特点：让碰到的活物被寄生
+
+恐怖之母总是对每种事物的名字耿耿于怀，
+她为自己的名字想了好半天，以前就想过
+好多好多名字例如“冥河夜叉”、“异形
+虫母”、“血肉复生者”、“怪诞魔”之
+类的，后来她终于定下来个名字——这还
+是她第4135个孩子替她想出来的。
+
+[PARASITE_TERROR_DESCRIPTION]
+恐怖寄生虫在生长成熟之后会撕碎宿主的
+身体钻出来。
+
+耐久：变化
+速度：很快
+特点：生命会根据寄生的时间而定
+
+恐怖寄生虫有个远房表亲，那种寄生虫长
+得像一条带着这张脸的白色的蠕虫。那些
+家伙不通过啥卵啥有性生殖产生的，其实
+就是人体内心的恐惧实体化的样子。另
+外……能让人恐惧实体化的人……名字好
+像叫欧兰……算了那家伙跟这种蜘蛛没半
+毛钱关系。
+
+[REVERSER_DESCRIPTION]
+反逆者发射的精神球体会让你的器械叛变。
+
+生命：稍高
+速度：稍慢
+特点：不受火的伤害
+
+反叛者们曾经的统领名为扎赉特。他后来
+因为莫须有的罪而被打入牢狱。逃脱后的
+他建立起了自己的军队，但后来仍没有敌
+过地狱要塞。后来这支军队归属于了地狱
+骑士团。
+
+[BERSERKER_DESCRIPTION]
+狂战士在死后会引发剧烈的爆炸。
+
+生命：中等
+速度：快
+特点：不受火的伤害
+
+恩布勒姆·安娜所训练的一支军队。她是
+一只因为下界之星而幻化成人型的烈焰人。
+就凋灵骷髅们所说，她简直就是暴戾的代
+表。疯狂扑向敌人的狂战士们永远都是敌
+人心中的恐惧。
+库尔·咒并不喜欢这些家伙，他曾说过：
+“这东西还是扔到一边比较好。”
+
+[DULLAHAN_DESCRIPTION]
+无头骑士在越过器械的同时还会给予你爆
+裂头颅的打击。
+
+生命：高
+速度：快，而后慢
+特点：不受火的伤害，但害怕金
+
+库尔·咒所训练的他最骄傲的一支军队。
+每个无头骑士都有着最强的体格和战斗力。
+不是每个凋灵骷髅都能割下自己的头的，
+一般骷髅这样只会丢掉自己的性命。
+
+[HELL_CHARIOT_DESCRIPTION]
+地狱战车装载着灵魂沙王的棺材，并碾碎
+途中的器械。
+
+生命：很高
+速度：中等
+特点：爆炸后会出现灵魂沙王
+弱点：电
+
+地狱里的黑科技制造师史蒂芬爷制造。拥
+有不错的装载力和韧性。不过因为一些缺
+陷而特别怕电——至少库尔·咒是不敢坐
+的。
+
+[ANUBISAND_DESCRIPTION]
+灵魂沙王在天上飞行的时候会召唤出灵魂
+沙挡住你的子弹。
+
+特点：能够飞行
+
+这些“骷髅”实际上并不是凋灵骷髅，它
+们是由统治灵魂沙漠的斯本拉按照自己的
+模样，用灵魂沙烧成的陶人偶罢了。
+
+[FURNACE_MINECART_DESCRIPTION]
+动力矿车会在僵尸突破你的防线后杀死一
+列的僵尸，重新给你一次机会。
+
+这种动力矿车有着很强的杀伤力，它们是
+通过指令创造出来的。因此它们的花费也
+非常昂贵，无法大规模生产，只能用于固
+守你的防线。
+
+[MINE_DESCRIPTION]
+矿场能在白天的时候给你提供红石。
+
+矿场是由工业的挖矿机修改而来的，它们
+由太阳能供能，并且设置了只挖掘红石矿
+的设定。话说……你直接用太阳能创造机
+械能不行么！
+
+[VILLAGER_DESCRIPTION]
+            坑爹村民为你提供一些关于
+            器械的知识。
+
+            很奇怪的一个人，似乎掌握
+            着所有器械的知识。对于新
+            器械也没有表现出任何的困
+            惑。据说他曾经是个研究机
+            械学的图书管理员，后来尸
+            界大战爆发就开始来这里了。
+
+[PUMPKIN_WAGON_DESCRIPTION]
+南瓜马车是和动力矿车一样的防线，但是
+会发光。
+
+南瓜马车依附着灵魂，他们渴望获得自由
+。因此在接触到死亡后，它们便会飞快的
+冲出去，再也不会回来。
+
+[ORANT_DESCRIPTION]
+            欧兰特是居住于这片沼泽的
+            神秘术士。
+
+            欧兰特出生在万圣节这一天，
+            她是一位普通的神秘术士。
+            实际上，她的生平非常复杂
+            ，她曾经是一个带有灵魂的
+            南瓜灯。在她得到下界之星
+            的力量后就变成了现在的样
+            子。从此她便有了控制灵魂
+            、创造恐惧以及给予死物生
+            命的能力。在和她相处的时
+            候要注意，她有一些精神上
+            的疾病。
+
+她其实很想有人能够理解她。
+
+[MAGICANDY_DESCRIPTION]
+神奇糖果会让吃掉它的器械拥有超级的力
+量。
+
+这玩意是在器械中非常流行的一款零食，
+跟辐射4里面的核子可乐一样。每到万圣
+节家家户户的器械都会向门里面的人要糖
+，就连僵尸们都参与进去了。
+
+[COFFIN_DESCRIPTION]
+棺材会阻挡你水平发射的子弹，并在棺材
+盖被摧毁后出现一只僵尸。当在最后一波
+时，会出现棺材盖僵尸。
+
+这些棺材是欧兰特堕落的丈夫德瑞前来招
+呼来访者的。
+
+[COFFIN_LID_ZOMBIE_DESCRIPTION]
+棺材盖僵尸会在最后一波从棺材中出现。
+他们的棺材盖给他们提供了强力的防御。
+
+这些可怜的家伙被安排在棺材里度过一生。
+
+[ALMANAC_DESCRIPTION]
+图鉴会将你获得或见过的所有东西收录起
+来。
+
+拥有神奇力量的书，似乎能立马给出所见
+到物体的答案。貌似和SCP有点关系，不过
+比起被收录这东西还是你留着吧。
+
+[FRANKENSTEIN_DESCRIPTION]
+你所见到的这个尸块恶魔就是德瑞灵魂的
+化身。
+
+我们提到过欧兰特她的丈夫德瑞对吧？其
+实他早就已经入棺了。在他自己创造的用
+来守卫村子的机器——铁傀儡失控后，在
+一个暴风雨夜与其同归于尽……很像科学
+怪人的剧情吧？他们一家其实被魔神赫若
+博瑞恩下达了诅咒——必定会被自己所创
+之物杀死。
+
+
+[DREAM_KEY_DESCRIPTION]
+梦境之匙允许你打开通往梦境世界的大门。
+
+对每个人来说梦都再熟悉不过了。然而你
+知道欧兰特他们所在世界的梦境世界的样
+子是什么吗？其实我们已经知道了——那
+个地方全是方形的，方块没有重力，奇形
+怪状的生物，永动机……就是这么一个荒
+诞可笑的地方——难道这不是梦么？
+
+[NYAN_CAT_DESCRIPTION]
+彩虹猫能够萌死所有碰见它的僵尸。
+
+NyanNyanNyanNyanNyanNyanNyanNyanNyan
+NyanNyanNyanNyanNyanNyanNyanNyanNyan
+NyanNyanNyanNyanNyanNyanNyanNyanNyan
+NyanNyanNyanNyanNyanNyanNyanNyan~
+
+[BOAT_ZOMBIE_DESCRIPTION]
+船僵尸能够浮在水上作战。
+
+直接把自己身子穿在船上真的不会漏水么？
+哦，我差点忘了这是梦了。
+
+[LUCID_DREAM_DESCRIPTION]
+清明梦的巨大魔力会让器械爆发。
+
+这东西是哆来咪手上的那一堆，你信么？
+不信？好吧。不管你信不信我反正信了。
+你到底信不信？！算了你不信就算了。
+
+[DOREMY_SWEET_DESCRIPTION]
+                      哆来咪·苏伊特
+                      是居住在梦境的
+                      貘妖怪。
+
+                      梦境的守护者，守
+                      护着清明梦的秘密，
+                      拥有食梦和造梦的
+                      能力。和月都的稀
+                      神探女是朋友关系，
+                      并创造了伪月都来
+迷惑入侵者。（虽然后来还是放灵梦她们去
+真月都了……）似乎最近在为方块异变的事
+而烦恼。
+
+[BLINDNESS_DESCRIPTION]
+致盲是出现在梦境世界的黑暗诅咒。它能
+让你暂时无法识别关于你自己的所有信息。
+
+自从方块异变开始，哆来咪就经常感到看
+不清东西，读书的时候眼前总是一片模糊。
+起初她没有在意，以为是梦境的关系。可
+是后来症状愈加严重，她才意识到，有一
+股邪恶力量入侵了。
+
+[BLOCK_INCIDENT_DESCRIPTION]
+方块异变是大量方块生物入侵幻想乡的异
+变。
+
+方块异变开始于村民一行人来到梦境世界
+前十一天时。入侵幻想乡的生物大部分是
+些对人敌对的生物，如僵尸、骷髅、蜘蛛
+等。似乎这些生物不怕弹幕，因此连神社
+的巫女也十分苦恼。
+
+[ENDER_CHEST_DESCRIPTION]
+这个箱子本来不是很愿意被做成要与其他
+箱子共用空间的末影箱，但是它每天都可
+以参加一场免费的下午茶，所以它答应
+了。
+
+                        ——作家光离
+
+[NYANGHTMARE_CAT_DESCRIPTION]
+噩梦猫会刺死它们所恨的一切。
+
+“我恨你。”
+
+[NIGHTMARE_DESCRIPTION]
+梦魇统治着恐怖的噩梦。
+
+没有人知道他从哪里来，也没有人知道他
+如何来到的。他的一切都是一个谜，没有
+人知道任何关于他的事情——除了他残忍
+的杀人手段。
+
+[TOKIKO_DESCRIPTION]
+                      朱鹭子是喜欢看
+                      书的朱鹭妖怪。
+                      
+                      三年前因为霖之
+                      助的约定而看守
+                      霖之助的店——
+                      香霖堂。然而他
+                      却一直没有回来。
+                      可怜的小鸟只能
+                      一直被困在“约
+                      定”这座铁笼中。
+
+[MISSING_OF_RINNOSUKE_DESCRIPTION]
+              霖之助声称要去外界，然
+              而却一直没有回来。
+                      
+              三年前他留下了一张纸条，
+              让朱鹭子看守他的店。之
+              后便一直没有回来。人们
+              便称“霖之助大概的确是
+死了。”。甚至怀疑他就是这场异变的主
+谋。
+
+[HORIWAKA_RAIKO_DESCRIPTION]
+堀川雷鼓是由鼓变化成人的付丧神。
+
+异变发生后她也没好到哪里去，手无寸铁
+的她只能逃避那些不怕弹幕的怪物。不过
+看起来她的确是找对人了。
+
+[SKULL_CHARIOT_DESCRIPTION]
+头颅战车是地狱军队的产物。
+
+地狱里的军队往往会割下敌人的头颅，固
+定在一个小车里，然后抬上前线，起到威
+吓敌人的的作用。这玩意有时候还真的派
+上用场。
+
+[UCHIDENOKODUCHI_DESCRIPTION]
+万宝槌的魔力能够让器械爆发。
+
+这个是削弱版的，不然器械就都成付丧神
+了……
+
+[REVERSE_SATELLITE_DESCRIPTION]
+反则卫星会让你的视野颠倒。
+
+不知道从哪儿飘来的卫星，上面似乎有正
+邪的影子。工艺貌似来自于地狱的黑科技
+制造工匠之一史蒂芬爷。
+
+[COST]
+花费
+
+[WAIT_TIME]
+冷却时间
+
+[WAIT_TIME_SHORT]
+短
+
+[WAIT_TIME_LONG]
+长
+
+[WAIT_TIME_VERY_LONG]
+很长

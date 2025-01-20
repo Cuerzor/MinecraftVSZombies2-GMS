@@ -1,0 +1,46 @@
+var num;
+num = -4
+switch (argument0){
+	case mscMainMenu: num = 1;break;
+	case mscChoosing: num = 2;break;
+	case mscDay: num = 3;break;
+	case mscHalloweenMap: num = 4;break;
+	case mscHalloween: num = 5;break;
+	case mscMinigame1: num = 6;break;
+	case mscMinigame2: case mscMinigame2_: case mscMinigame2_all: num = 7;break;
+	case mscFrankenstein: num = 8;break;
+	case mscDreamlandMap: num = 9;break;
+	case mscDreamland: num = 10;break;
+	case mscTheBindingofIsaac: num = 11;break;
+	case mscRepentant: num = 12;break;
+	case mscSacrificial: num = 13;break;
+	case mscBeDone: num = 14;break;
+	case mscGensokyo: num = 15;break;
+	case mscTrapofAppointment: num = 16;break;
+	case mscInterlude: num = 17;break;
+	case mscTeruharijouMap: num = 18;break;
+	case mscTeruharijou: num = 19;break;
+	case mscWakasagihime: num = 20;break;
+	case mscSekibanki: num = 21;break;
+	case mscSuspension: num = 22;break;
+	case mscGardenoftheSun: num = 23;break;
+	case mscKagerou: num = 24;break;
+	case mscSeija: num = 25;break;
+	case mscRumourCrusherTeruharijou: num = 26;break;
+	case mscTeruharijouFinal: num = 27;break;
+	case mscTeruharijouBoss: num = 28;break;
+	case mscTeruharijouOver: num = 29;break;
+	case mscMausoleum: num = 30;break;
+	case mscMausoleumMap:  num = 31; break;
+	case mscMausoleumChess:  num = 32; break;
+	case mscRumourCrusherMausoleum: num = 33;break;
+	case mscLogicAndTrick: num = 34;break;
+	case mscDaiSuspension2: num = 35;break;
+	case mscRumourCrusherMausoleum2: num = 36;break;
+	case mscObjection: num = 37; break;
+	case mscPreludeOfPursuit: num = 38; break;
+	case mscPursuit: num = 39; break;
+	case mscIncredibleStory: num = 40; break;
+	case mscMausoleumFinal: num = 41; break;
+}
+return num;

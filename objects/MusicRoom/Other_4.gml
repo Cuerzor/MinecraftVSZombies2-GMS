@@ -1,0 +1,1 @@
+button_create(8,576,Button2,id,0,4,strBack,roomMainMenu,0)

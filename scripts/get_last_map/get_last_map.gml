@@ -1,0 +1,1 @@
+return map_to_room(global.LastMap);

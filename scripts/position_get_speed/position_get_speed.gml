@@ -1,0 +1,1 @@
+return sqrt(sqr(sqrt(sqr(xspeed)+sqr(zspeed)))+sqr(yspeed));

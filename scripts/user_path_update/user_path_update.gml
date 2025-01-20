@@ -1,0 +1,1 @@
+userPath=working_directory+"user_"+string(global.RunningPlayer)+".dat"

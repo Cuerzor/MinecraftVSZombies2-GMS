@@ -1,0 +1,26 @@
+REGU = 0;
+LEAT = 0;
+IRON = 0;
+FLAG = 0;
+SKEL = 0;
+GHOS = 0;
+GARG = 0;
+MUMM = 0;
+WERE = 0;
+SPID = 0;
+CAVE = 0;
+GHAS = 0;
+MOTH = 0;
+PARA = 0;
+REVE = 0;
+BERS = 0;
+DULL = 0;
+CHAR = 0;
+ANUB = 0;
+REFL = 0;
+SPEL = 0;
+WICK = 0;
+SHIK = 0;
+EMPE = 0;
+
+MUTA = 0;

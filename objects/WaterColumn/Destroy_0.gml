@@ -1,0 +1,2 @@
+ps_destroy(partSystem)
+audio_stop_sound(water_sound)

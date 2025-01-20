@@ -1,0 +1,32 @@
+{
+    "id": "ac698f51-3fbb-45e5-9058-0183e42e4105",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "ac698f51-3fbb-45e5-9058-0183e42e4105",
+    "children": [
+        "b2675522-897d-4af1-926c-ec3fac48b4ed",
+        "115f2bc1-265d-4fdb-9e47-9d5564d27dfc",
+        "dd80e002-cd63-4a93-ba27-994da8e9daf4",
+        "bda01970-ea83-4277-bfa5-91bed3b8855a",
+        "79b6e4a2-e208-4734-ad26-9dbc5b99a780",
+        "3cbcb9cf-c7e5-4d7d-99fd-8040e0e46597",
+        "5842423f-9b1a-4e9c-9fb0-3101ca17bcc5",
+        "91cbc912-a85d-446d-84d1-a91868ca4663",
+        "802e1fa0-9579-465f-9ad6-7e4bd05594ad",
+        "35724460-e802-415b-98ea-811099c2a8ea",
+        "07895ae1-d4c6-4aaa-97c8-2d6ad460660f",
+        "c0477983-c074-4d37-8cbf-8a81179e9599",
+        "dceafced-5b81-4fd3-bca1-6543e00836db",
+        "af003120-be57-41b0-8e00-9a7017cb897c",
+        "a83ddc64-5174-4432-873e-523a91078805",
+        "e9538e45-1aad-4899-998c-51679f026900",
+        "58d6c9d8-93a1-47ad-91e6-f75631701662",
+        "2c8f8681-86ed-4448-a7b5-9b9d48511755",
+        "1fbdc630-7d2e-4a77-993c-f6586d1403c9",
+        "887f7424-23b9-4b1b-a413-05608f2f712e"
+    ],
+    "filterType": "GMObject",
+    "folderName": "Backstages",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

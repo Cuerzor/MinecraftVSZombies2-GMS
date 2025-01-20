@@ -1,0 +1,10 @@
+noobj=0
+obj=-100
+stop=0
+image_speed=0
+type=0
+pageType = 0;
+returnRoom = -4;
+inLevel =0
+option = 0
+clickable = 0

@@ -1,0 +1,31 @@
+{
+    "id": "0a493eb2-c7f7-4836-931a-95aaba8c92f3",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "0a493eb2-c7f7-4836-931a-95aaba8c92f3",
+    "children": [
+        "199b8d8d-0ea1-43e3-9543-846fa9c6e444",
+        "ffd5ef54-4669-4303-805e-125ce2c8bc82",
+        "d8ea6cae-5946-46d9-864a-671c979252f8",
+        "5989aac3-014e-47ee-928d-51caf6179d92",
+        "a8e17be0-ca3a-45e0-88d5-63f1637fe5ef",
+        "70f7972a-2e9f-4707-84de-372696a1ebbc",
+        "d5eba8c3-07d0-42e1-9fd7-3e0838cb5901",
+        "a069959d-2523-4ee2-9150-dc4a0d2b843c",
+        "1f718015-5323-46a3-a014-c98ff109811c",
+        "28e8bb9e-3084-4d09-b92f-8e89cb9283fa",
+        "34c51e02-351a-422c-8e8b-b99a4ef430b0",
+        "6bd9c0c1-1fcd-4edf-a211-6a8b7d0af801",
+        "b9c357f5-9ffd-4b1b-9377-159a60cbd94b",
+        "6a5aeec0-4201-4f5b-bc9c-553c083ade7e",
+        "bec82254-1025-4db9-bee7-27822073157f",
+        "f8cd84d7-934d-43bd-be33-4a5bc41a2925",
+        "0ef3aab2-f432-439d-8b78-bbc9f2fe0b46",
+        "5a7bda68-cb88-4a94-bc8f-973a83f1ae63",
+        "39eb4ac0-7a93-4276-bbb2-92a367ec2b1f"
+    ],
+    "filterType": "GMObject",
+    "folderName": "Chess",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

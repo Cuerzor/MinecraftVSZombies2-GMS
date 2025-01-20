@@ -1,0 +1,5 @@
+draw_self()
+draw_set_font(fntArial12)
+draw_set_color(c_black)
+draw_text(x+16,y+16,txt)
+draw_set_color(c_white)

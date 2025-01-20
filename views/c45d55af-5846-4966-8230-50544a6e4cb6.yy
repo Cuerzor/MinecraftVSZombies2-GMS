@@ -1,0 +1,30 @@
+{
+    "id": "c45d55af-5846-4966-8230-50544a6e4cb6",
+    "modelName": "GMFolder",
+    "mvc": "1.1",
+    "name": "c45d55af-5846-4966-8230-50544a6e4cb6",
+    "children": [
+        "b0bad4f7-c01f-4061-aaf5-e1e1ba4210be",
+        "f1e5a21d-540c-4526-8af4-554ff5b5b4e9",
+        "5b417a02-811e-4fcf-9683-4a89c0929596",
+        "85eb5c50-92d7-4ce8-8962-becdca0b2ef8",
+        "61c8a228-104e-4033-a39a-1832f15aeb20",
+        "23946404-840d-40f4-ae0a-52fef55ac265",
+        "9f0651ee-c3d6-4165-a2f0-c41b6ed1be30",
+        "da4b29fc-35cb-416c-965f-ed66d4c8ae10",
+        "85d8c7ed-2a53-4cfb-bee6-2d9abbecfb17",
+        "97ea79fb-953d-43aa-bbbc-14fff1d5abdb",
+        "5bad3a42-d919-4f0f-9385-26a4c29596fe",
+        "5b7b75f0-eb1d-4739-a223-9e29814be46f",
+        "da17f4d3-0a11-4769-99de-2ad5a71693e6",
+        "3e27c877-b3ca-46d9-b5f8-bd607576754e",
+        "76f718b5-6ac4-48cb-9468-ee56a2bdbd4c",
+        "86d19f81-acb1-41e5-9b26-9316f433efd4",
+        "937ead64-d466-412f-b951-e8057bea1f56",
+        "95694bc0-2151-45e3-9dbb-df8b20b02a8f"
+    ],
+    "filterType": "GMSprite",
+    "folderName": "Levels",
+    "isDefaultView": false,
+    "localisedFolderName": ""
+}

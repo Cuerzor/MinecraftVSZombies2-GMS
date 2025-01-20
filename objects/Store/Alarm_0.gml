@@ -1,0 +1,1 @@
+character_start(code_to_chapter(global.Plot),code_to_level(global.Plot),1)

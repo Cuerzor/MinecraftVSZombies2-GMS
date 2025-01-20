@@ -1,0 +1,64 @@
+[RELOADING]
+Reloading¡­¡­
+
+[NOT_ENOUGH_ME]
+Not enough ME
+
+[HALLOWEEN]
+Halloween
+
+[DREAMLAND]
+Dreamland
+
+[KOURINDOU]
+Kourindou
+
+[TERUHARIJOU]
+Teruharijou
+
+[LEVEL_NAME_TUTORIAL]
+Tutorial
+
+[LEVEL_NAME_00]
+Prologue
+
+[LEVEL_NAME_01]
+Halloween-{LEVEL}
+
+[LEVEL_NAME_02]
+Dreamland-{LEVEL}
+
+[LEVEL_NAME_03]
+Teruharijou-{LEVEL}
+
+[NIGHTMARE_ERROR_1]
+Don't trust that villager, he is a devil.
+
+[NIGHTMARE_ERROR_2]
+Do you really think only we are black.
+
+[NIGHTMARE_ERROR_3]
+This is the last chance, I warned you.
+
+[NIGHTMARE_ERROR_4]
+Well, I won't ask you any more.
+
+[STORY_01_1]
+Once upon a time, there was a devil in the world. The devil made a 
+great mess in the world with his powerful magic. The world was full
+of chaos.
+
+[STORY_01_2]
+Then the devil created the nether - a place full of darkness, heat 
+and pain. The devil buried his body in the nether, and his soul 
+continued to wreak havoc in the world.
+
+[STORY_01_3]
+However, the people of the nether betrayed the devil. They created
+a strong warrior with the devil's body. And finally, the soul of 
+the devil was defeated by the warrior.
+
+[STORY_01_4]
+Subsequently, a manager in the nether created a large clay doll, 
+which sealed the devil's soul in it, and will be forever imprisoned,
+until today.

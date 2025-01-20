@@ -1,0 +1,1 @@
+return ZombieName[argument0];

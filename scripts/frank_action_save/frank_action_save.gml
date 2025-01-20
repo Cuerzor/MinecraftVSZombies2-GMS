@@ -1,0 +1,12 @@
+image_a=image_angle
+body_a=body_angle
+head_a=head_angle
+RUarm_a=RUarm_angle
+LUarm_a=LUarm_angle
+RLarm_a=RLarm_angle
+LLarm_a=LLarm_angle
+RUleg_a=RUleg_angle
+LUleg_a=LUleg_angle
+RLleg_a=RLleg_angle
+LLleg_a=LLleg_angle
+legheight_a=legheight

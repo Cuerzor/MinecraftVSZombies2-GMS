@@ -1,0 +1,12 @@
+butt_a = butt_angle;
+waist_a = waist_angle;
+chest_a = chest_angle;
+neck_a = neck_angle;
+head_a = head_angle;
+jaws_a = jaws_angle;
+outer_upper_arm_a = outer_upper_arm_angle;
+outer_lower_arm_a = outer_lower_arm_angle;
+inner_upper_arm_a = inner_upper_arm_angle;
+inner_lower_arm_a = inner_lower_arm_angle;
+inner_upper_arm_ysc = inner_upper_arm_yscale;
+outer_upper_arm_ysc = outer_upper_arm_yscale;
