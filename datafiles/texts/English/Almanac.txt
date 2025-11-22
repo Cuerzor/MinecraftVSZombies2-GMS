@@ -1,122 +1,122 @@
-[DISPENSER]
+ï»¿[DISPENSER]
 Dispenser
 
 [DISPENSER_TOOLTIP]
-Shoot arrows at the enemy
+Shoots arrows at the enemy
 
 [FURNACE]
 Furnace
 
 [FURNACE_TOOLTIP]
-Gives you additional redstones
+Produces additional redstone
 
 [OBSIDIAN]
 Obsidian
 
 [OBSIDIAN_TOOLTIP]
-Block off enemies and protects your other weapons
+Blocks off enemies
 
 [MINE_TNT]
 Mine TNT
 
 [MINE_TNT_TOOLTIP]
-Explodes on contact,but takes time to arm itself
+Explodes on contact, but takes time to arm itself
 
 [SMALL_DISPENSER]
 Small Dispenser
 
 [SMALL_DISPENSER_TOOLTIP]
-Shoot short-ranged snowball at the enemy
+Shoot short-ranged snowballs at the enemy
 
 [MOONLIGHT_SENSOR]
 Moonlight Sensor
 
 [MOONLIGHT_SENSOR_TOOLTIP]
-Provides lesser ME automatically
+Provides ME automatically
 
 [GLOWSTONE]
 Glowstone
 
 [GLOWSTONE_TOOLTIP]
-Light up an area, can detect ghosts, guard weapons from the revolting and dispel the mist
+Light up an area, can detect ghosts, prevent mesmerization and dispels mist
 
 [IMPISTON]
 Impiston
 
 [IMPISTON_TOOLTIP]
-Push enemies back for a distance, but takes time to recovery
+Pushes enemies back, but takes time to recover
 
 [TNT]
 TNT
 
 [TNT_TOOLTIP]
-Blow up all enemies in an area after being drived
+Blow up all enemies in an area when activated
 
 [SOUL_FORGE]
 Soul Forge
 
 [SOUL_FORGE_TOOLTIP]
-Shoot divisive fireballs
+Shoot divisible fireballs
 
 [SILVENSER]
 Silvenser
 
 [SILVENSER_TOOLTIP]
-Shoot knifes that can slice fleshes, but is helpless for hard things
+Shoot knives that slice flesh, but can't damage hard things
 
 [MAGICHEST]
 Magichest
 
 [MAGICHEST_TOOLTIP]
-Swallow an enemy, then changes into a magic bean
+Swallow an enemy, then changes into a star-shard
 
 [LILY_PAD]
 Lily Pad
 
 [LILY_PAD_TOOLTIP]
-Lets you plant non-aquatic weapons on water
+Lets you plant non-aquatic contraptions on water
 
 [DRIVENSER]
 Drivenser
 
 [DRIVENSER_TOOLTIP]
-Is stackable, increase the number of shooting arrows after stacked
+Is stackable, increase the number of arrows when stacked
 
 [GRAVITY_BLOCK]
 Gravity Block
 
 [GRAVITY_BLOCK_TOOLTIP]
-Increases the gravity of objects above it
+Pulls down objects above it
 
 [VORTEX_HOPPER]
 Vortex Hopper
 
 [VORTEX_HOPPER_TOOLTIP]
-Pulls nearby enemies into the water
+Pulls nearby enemies into water
 
 [PISTENSER]
 Pistenser
 
 [PISTENSER_TOOLTIP]
-Can stretch itself to attack at enemies in the air
+Can stretch itself to attack aerial enemies
 
 [TOTENSER]
 Totenser
 
 [TOTENSER_TOOLTIP]
-Shoot darts of weakness and burn enemies
+Shoot darts of weakness and burns nearby enemies
 
 [DREAM_CRYSTAL]
 Dream Crystal
 
 [DREAM_CRYSTAL_TOOLTIP]
-A selfremediable Obstacle
+Blocks enemies, regenerates health over time
 
 [DREAM_SILK]
 Dream Silk
 
 [DREAM_SILK_TOOLTIP]
-Let a weapon fall asleep, creates a magic bean after it wakes up
+Makes a contraption fall asleep, creates a stard-shard after it wakes up
 
 [WOODEN_DROPPER]
 Wooden Dropper
@@ -136,23 +136,221 @@ Stone Dropper
 [STONE_DROPPER_TOOLTIP]
 Pops up a cobble or a boulder
 
+[THUNDER_DRUM]
+Thunder Drum
+
+[THUNDER_DRUM_TOOLTIP]
+Knocks back mobs on the ground and changes their row
+
+[GOLDEN_APPLE]
+Golden Apple
+
+[GOLDEN_APPLE_TOOLTIP]
+Hynotises an enemy and makes it fight for you
+
+[TESLA_COIL]
+Tesla Coil
+
+[TESLA_COIL_TOOLTIP]
+Uses lightning to strike surrounding enemies
+
+[STONE_FENCE]
+Stone Fence
+
+[STONE_FENCE_TOOLTIP]
+Protects contraptions inside it
+
+[GIANT_BOWL]
+Giant Bowl
+
+[GIANT_BOWL_TOOLTIP]
+Stores star-shards while producing more of them
+
+[NOTE_BLOCK]
+Note Block
+
+[NOTE_BLOCK_TOOLTIP]
+Shoots notes that bounce between itself and mobs
+
+[GRAVITATION_BOMB]
+Gravitation Bomb
+
+[GRAVITATION_BOMB_TOOLTIP]
+Pulls nearby enemies towards itself
+
+[DOUBLENSER]
+Doublenser
+
+[DOUBLENSER_TOOLTIP]
+Shoots twice the amount of arrows backwards
+
+[DEVOURER]
+Devourer
+
+[DEVOURER_TOOLTIP]
+Shreds spawners
+
+[NECROTOMBSTONE]
+Necrotombstone
+
+[NECROTOMBSTONE_TOOLTIP]
+Summon Skeleton Warriors to fight for you
+
+[LIGHTNING_ORB]
+Lightning Orb
+
+[LIGHTNING_ORB_TOOLTIP]
+Barrier which cancels projectiles
+
+[HELL_FIRE]
+Hell Fire
+
+[HELL_FIRE_TOOLTIP]
+Lights up arrows that pass through, making them deal double damage
+
+[DESIRE_POT]
+Desire Pot
+
+[DESIRE_POT_TOOLTIP]
+Duplicates power-ups retrieved from enemies
+
 [SNIPENSER]
 Snipenser
 
 [SNIPENSER_TOOLTIP]
-Shoot sniper arrows at the nearest enemy
-
-[SNIPENSER]
-Thunder Drum
-
-[SNIPENSER_TOOLTIP]
-Changes the row of enemies stand on the ground
+Shoot homing arrows at the nearest enemy
 
 [ANTI_GRAVITY_BLOCK]
 Anti-Gravity Block
 
 [ANTI_GRAVITY_BLOCK_TOOLTIP]
 Blow off the armor of enemies that step on it
+
+[GOLDEN_DROPPER]
+Golden Dropper
+
+[GOLDEN_DROPPER_TOOLTIP]
+Shoots golden balls which bounce between enemies and produce emeralds
+
+[DIAMOND_SPIKES]
+Diamond Spikes
+
+[DIAMOND_SPIKES_TOOLTIP]
+Breaks multiple vehicles and also damages enemies walking above it
+
+[ANVIL]
+Anvil
+
+[ANVIL_TOOLTIP]
+Falls from the sky to squash zombies, then becomes a barrier
+
+[COMMAND_BLOCK]
+Command Block
+
+[COMMAND_BLOCK_TOOLTIP]
+Allows player to bring two of the same contraptions, cooldown time will be counted seperately
+
+[PEARL_RETURN]
+Return bead
+
+[PEARL_RETURN_TOOLTIP]
+Return one bead to starting point
+
+[LENGTHEN_PLATE]
+Extend paddle
+
+[LENGTHEN_PLATE_TOOLTIP]
+Lengthen your plate
+
+[BUY_PEARL]
+Buy beads
+
+[BUY_PEARL_TOOLTIP]
+Have an additional bead
+
+[RUMOUR_CARD_00]
+The Mastermind
+
+[RUMOUR_CARD_00_TOOLTIP]
+The mastermind behind the whole incident
+
+[RUMOUR_CARD_01]
+Ask Sekibanki
+
+[RUMOUR_CARD_01_TOOLTIP]
+Ask Sekibanki
+
+[RUMOUR_CARD_02]
+Ask Seija
+
+[RUMOUR_CARD_02_TOOLTIP]
+Ask Seija
+
+[RUMOUR_CARD_03]
+Occupied throne
+
+[RUMOUR_CARD_03_TOOLTIP]
+There's someone on the throne
+
+[RUMOUR_CARD_04]
+Empty throne
+
+[RUMOUR_CARD_04_TOOLTIP]
+There's no one on the throne
+
+[RUMOUR_CARD_05]
+Suspicious statue
+
+[RUMOUR_CARD_05_TOOLTIP]
+A three-headed statue with no lower body
+
+[RUMOUR_CARD_06]
+Ask Seiga with hairpin
+
+[RUMOUR_CARD_06_TOOLTIP]
+Ask Seiga with hairpin
+
+[RUMOUR_CARD_07]
+Ask Seiga without hairpin
+
+[RUMOUR_CARD_07_TOOLTIP]
+Ask Seiga without hairpin
+
+[RUMOUR_CARD_08]
+Hairpin's whereabouts
+
+[RUMOUR_CARD_08_TOOLTIP]
+Where did the hairpin go?
+
+[RUMOUR_CARD_08_01]
+Real hairpin
+
+[RUMOUR_CARD_08_01_TOOLTIP]
+The real hairpin able to penetrate walls
+
+[RUMOUR_CARD_08_02]
+Lost hairpin beads
+
+[RUMOUR_CARD_08_02_TOOLTIP]
+Broken beads from the real hairpin
+
+[RUMOUR_CARD_09]
+Newspaper
+
+[RUMOUR_CARD_09_TOOLTIP]
+Newspaper about a theft
+
+[RUMOUR_CARD_09_01]
+Newspaper theft
+
+[RUMOUR_CARD_09_01_TOOLTIP]
+Newspaper about a theft, something odd is in the photograph
+
+[RUMOUR_CARD_10]
+Broken beads
+
+[RUMOUR_CARD_10_TOOLTIP]
+Broken beads on the hairpin?
 
 [ZOMBIE]
 Zombie
@@ -161,7 +359,7 @@ Zombie
 Leather Hat Zombie
 
 [IRON_HELMETED_ZOMBIE]
-Iron Helmeted Zombie
+Iron Helmet Zombie
 
 [FLAG_ZOMBIE]
 Flag Zombie
@@ -197,7 +395,7 @@ Mother Terror
 Parasite Terror
 
 [REVERSER]
-Reverser
+Mesmerizer
 
 [BERSERKER]
 Berserker
@@ -210,6 +408,31 @@ Hell Chariot
 
 [ANUBISAND]
 Anubisand
+
+[REFLECTION_BARRIER_ZOMBIE]
+Reflection Barrier Zombie
+
+[SPELL_ZOMBIE]
+Spell Zombie
+
+[WICKED_HERMIT_ZOMBIE]
+Wicked Hermit Zombie
+
+[SHIKAISEN_ZOMBIE]
+Shikaisen Zombie
+
+[EMPEROR_ZOMBIE]
+Emperor Zombie
+
+[HACKER]
+Hacker
+
+[SAMURAI_SPIRIT]
+Samurai Spirit
+
+
+[MUTANT_ZOMBIE]
+Mutant Zombie
 
 [FURNACE_MINECART]
 Furnace Minecart
@@ -254,7 +477,7 @@ Boat Zombie
 Lucid Dream
 
 [DOREMY_SWEET]
-Doremy¡¤Sweet
+Doremy Sweet
 
 [BLOCK_INCIDENT]
 Block Incident
@@ -271,277 +494,376 @@ Nyanghtmare Cat
 [NIGHTMARE]
 Nightmare
 
-[TOKIKO]
-Tokiko
-
 [MISSING_OF_RINNOSUKE]
-Missing of Rinnosuke
+Disappearance of Rinnosuke
 
 [HORIWAKA_RAIKO]
-Horiwaka Raiko
+Horikawa Raiko
 
 [SKULL_CHARIOT]
 Skull Chariot
 
 [UCHIDENOKODUCHI]
-Uchidenokoduchi
+Uchide no kozuchi
 
 [REVERSE_SATELLITE]
 Reverse Satellite
 
+[RUMOUR_CANDLE]
+Rumour Candle
+
+[WITHER]
+Wither
+
+[BALLISTA]
+Ballista
+
+[SPAWNER]
+Spawner
+
+[SPIRIT]
+Spirit
+
+[NEWSPAPER_THEIF]
+Newspaper Thief
+
+[TOKIKO]
+Tokiko
+
+[WAKASAGIHIME]
+Wakasagihime
+
+[CUERZOR]
+Cuerzor
+
+[SEKIBANKI]
+Sekibanki
+
+[KIJIN_SEIJA]
+Kijin Seija
+
+[IMAIZUMI_KAGEROU]
+Imaizumi Kagerou
+
+[TORAMARU_SHOU]
+Toramaru Shou
+
+[NAZRIN]
+Nazrin
+
+[TOYOSATOMIMI_NO_MIKO]
+Toyosatomimi no Miko
+
+[MONONOBE_NO_FUTO]
+Mononobe no Futo
+
+[SOGA_NO_TOZIKO]
+Soga no Toziko
+
+[KAKU_SEIGA]
+Kaku Seiga
+
+[KIRISAME_MARISA]
+Kirisame Marisa
+
+[HIEDA_NO_AKYUU]
+Hieda no Akyuu
+
+[MIYAKO_YOSHIKA]
+Miyako Yoshika
+
+[FUTATSUIWA_MAMIZOU]
+Futatsuiwa Mamizou
+
 [DISPENSER_DESCRIPTION]
-·¢ÉäÆ÷ÊÇÄãµÄµÚÒ»µÀ·ÀÏß£¬ËüÃÇ·¢Éä¼ıÀ´
-±£ÎÀÄãµÄ·¿×Ó¡£
+Dispensers are your first line of 
+defense, they shoot arrows to protect
+your house.
 
-ÉËº¦£ºÖĞµÈ
+Damage: Medium
 
-¡°ÓĞÈËÎÊÎÒÎªÊ²Ã´ÎÒÄÜ²»ĞèÒªºìÊ¯¾ÍÄÜ·¢
-Éä¼ı£¬»¹ÓĞÈËÎÊÎÒÎªÊ²Ã´ÎÒÄÜ·¢ÉäÎŞÊıµÄ
-¼ı¡£¡±·¢ÉäÆ÷¶ÙÁËÒ»¶Ù£¬¡°µÚÒ»£¬ÎÒµÄÕ¤
-À¸Á¬×ÅÒ»¸öÂö³å£¬µÚ¶ş£¬ÎÒÄÚ²¿µÄ¹­¸½ÓĞ
-ÄÍ¾Ã450ºÍÎŞÏŞI¡£É¶£¿ÄãÎÊÎÒÎªÉ¶»áËµ»°
-£¿¡±
+"Why I can shoot arrows without 
+a redstone signal, and why I never run
+out of arrows to shoot you ask?" 
+Dispenser paused for a short while. 
+"First, a redstone pulse is connected 
+to my fence. Second, the bow inside
+me has Unbreaking 450 and Infinity I.
+Huh? Now you're asking why I can talk?"
 
 [FURNACE_DESCRIPTION]
-ÈÛÂ¯ÄÜÎªÄãÌá¹©¶îÍâµÄºìÊ¯¡£
+Furnaces give you extra redstone.
 
-Ìá¹©»úĞµÄÜ£ºÖĞµÈ
+Redstone production: Medium
 
-
-ÓĞÈËÏĞµÃ»ÅÔÚËüÏÂÃæ°²×°ÁËÒ»¸öÁ¬×Å¿ó³¡
-µÄÍ¶ÖÀÆ÷¡£Å¶£¬Õâ¸ö¿ó³¡ÊÇ¿¿µØÈÈÄÜµÄ¡£
+Someone connected a dropper to the 
+mineshaft under it. The mineshaft is 
+powered by geothermal energy by the way.
 
 [OBSIDIAN_DESCRIPTION]
-ºÚê×Ê¯µÄÇ¿Á¦×°¼×ÄÜ¹»µÖÓù½©Ê¬µÄ¹¥»÷¡£
+Obsidian's armor is high enough
+to block the attack from zombies.
 
-ÉúÃü£º¸ß
+Toughness: High
 
-ÌıËµ°ÑºÚê×Ê¯°Ú³ÉµØÓüÃÅµÄĞÎ×´ÔÙ·ÅÒ»¸ö
-ÈÛÂ¯ÓĞ¾ªÏ²¡£²»ÈçÊÔÊÔ¿´£¿
-
-
-
-
-
-
+They say something cool will
+happen if you form the shape 
+of a nether portal with obsidian 
+and place a furnace in the middle.
+Why not try it?
 
 
-
-
-
-
-
-¹§Ï²Äã±»Ë£ÁË
+Congratulations, you've been fooled.
 
 [MINE_TNT_DESCRIPTION]
-µØÀ×TNTÔÚÒ»¶¨Ê±¼äµÄ×°ÌîºóÄÜ¹»Õ¨·É½Ó
-½üµÄ½©Ê¬¡£
+The mine TNT blows up nearby zombies
+after some time.
 
-ÉËº¦£º¼«¸ß
+Damage: Extreme
 
-µØÀ×TNTÎªÊ²Ã´ĞèÒªÊ±¼äÀ´Ìî×°£¿ÕâµÄÈ·
-ÊÇ¸öÇ§¹ÅÄÑÌâ¡£Èç¹ûËüÄÜË²¼ä³öÀ´µÄ»°ÄÇ
-»¹ÅÂÊ²Ã´ÄØ£¿µ«ÔÚËü¿´À´£¬Õâ¼şÊÂÍ¦Õı³£
-µÄ¡£ÓÃËüµÄ»°À´Ëµ£¬¾ÍÊÇ¡°ÀÏ×ÓÔÚË¯¾õ£¡¡±
+Why do mine TNTs need time before
+exploding? It's a hard question.
+It'd be great if it armed instantly.
+But the mine TNT does not think about 
+such things. "Don't bother me while
+I'm sleeping.", it says.
     
 [SMALL_DISPENSER_DESCRIPTION]
-Ğ¡ĞÍ·¢ÉäÆ÷ÄÜ·¢Éä¶Ì¾àÀëµÄÑ©Çò¡£
+Small dispensers can shoot snowballs 
+at short distances.
 
-ÉËº¦£ºÖĞµÈ
-°×ÌìÊ§Ğ§
+Damage: Medium
+Can't be used during the day
 
-Ñ©ÇòÀï°ü×ÅÊ¯Í·£¬±ğÎÊÁË¡£
+There are stones inside the snowballs.
+Stop asking.
 
 [MOONLIGHT_SENSOR_DESCRIPTION]
-ÔÂ¹â´«¸ĞÆ÷¿ÉÒÔÔÚÍíÉÏÌá¹©»úĞµÄÜ
+Moonlight Sensors are able to provide
+ME at night. After some time, their
+production rate will increase.
 
-Ìá¹©»úĞµÄÜ£ºÖĞµÈÆ«¸ß
-°×ÌìÊ§Ğ§
+ME production: Low, then Medium
+Can't be used during the day
 
-ÓĞÊ±ºòÄãÃÇÒ²ĞíºÜºÃÆæÎªÊ²Ã´ÎªÊ²Ã´Ò»¿ª
-Ê¼Ëü²»ÊÇÈÕ¹â´«¸ĞÆ÷£¬ÎÒÒ²¿ÉÒÔ¸æËßÄã£º
-ÆäÊµÔÂ¹â´«¸ĞÖ»ÊÇËüµÄ¼æÖ°£¬Ö»²»¹ıËüÌ«
-Ï²»¶Õâ·İ¹¤×÷ÁË¡£
+Maybe you're asking why it isn't
+a Daylight Sensor. Being a
+Moonlight Sensor is only its
+part-time job, but it likes the
+job too much.
 
 [GLOWSTONE_DESCRIPTION]
-Ó©Ê¯·¢³öµÄ¹âÃ¢ÄÜÇıÉ¢ÃÔÎíºÍ·¢ÏÖÓÄÁé¡£
+The light from Glowstone can dispel 
+the mist, detect ghosts and prevent
+mind control.
 
-ÉÏµÛËµ£ºÒªÓĞ¹â£¬ËùÒÔµ®ÉúÁË»ğ°Ñ¡£ÉÏµÛ
-Ëµ£ºÒªÓĞ¹ÌÌ¬¹â£¬ËùÒÔµ®ÉúÁËÓ©Ê¯¡£ÉÏµÛ
-Ëµ£ºÒªÓĞ¿É¿ª¹ØµÄ¹ÌÌ¬¹â£¬ËùÒÔµ®ÉúÁËºì
-Ê¯µÆ¡£ÉÏµÛËµ£ººÃ°ÉÎÒ±à²»ÏÂÈ¥ÁË¡£
+God said, "Let there be light,"
+and there was the torch. God said,
+"Let there be solid light," and there
+was Glowstone. God said, "Let
+there be togglable solid light," and
+there was the redstone lamp. 
+God said, "Ok, that's all I,ve got."
 
 [IMPISTON_DESCRIPTION]
-³å»÷»îÈûÄÜ½«¹ÖÎï»÷ÍËºóÈı¸ñ²¢ÄÜ»÷ËéÊ¯
-ÖÊÎïÆ·£¬µ«¾ßÓĞÒ»¶¨µÄÀäÈ´Ê±¼ä¡£
+Impiston can knock back the mobs for
+three blocks and crash stone objects.
+Has a cooldown time.
 
-¹¥»÷£º¸ß
+Damage: Extreme
 
-³å»÷»îÈû²»°®ÓëÆäËûÈË´ò½»µÀ£¬ÒòÎªËû×Ü
-ÊÇÏ²»¶½«±ğÈË´Ó×Ô¼ºÉí±ßµ¯¿ª¡£Ëû²»Ï²»¶
-ÅóÓÑ£¬ÕæµÄ£¬Ëû×Ô¼ºÒ²²»ĞèÒª¡£ÒòÎªÔÚËû
-µÄĞÄÖĞ£¬Ö»ÓĞÒÀ¿¿×Ô¼º²ÅÄÜÍêÈ«½«×Ô¼ºµÄ
-Á¦Á¿ÍêÈ«±¬·¢³öÀ´¡£
+Impiston doesn't like to be with
+others, it'll push them away. Really,
+it doesn't need friends at all. Only 
+by relying on itself can it completely
+demonstrate it's power.
 
 [TNT_DESCRIPTION]
-TNTÔÚÇı¶¯ºóÄÜÕ¨ËÀÖÜÎ§µÄµĞÈË¡£
+After activation, TNT can explode and
+deal damage to the enemies nearby.
 
-ÉËº¦£º¼«¸ß
+Damage: Extreme
 
-TNTĞèÒª»ğÒ©À´ºÏ³É£¬µ«ÊÇÏÖÊµÖĞTNTºÍ»ğ
-Ò©Ã»ÓĞ°ëÃ«Ç®¹ØÏµ¡£ÎªÊ²Ã´ÄØ£¿ÎÒÒ²²»Öª
-µÀ¡£
+TNT is crafted with gunpowder, but
+it has no relationship with gunpowder
+in real life. Why? I don't
+know.
 
 [SOUL_FORGE_DESCRIPTION]
-Áé»êÈÛÂ¯ÄÜ¹»·¢ÉäÄÜ¹»·ÖÁÑÈı´ÎµÄ»ğµ¯¡£
+Soul forge fires fireballs which
+can split twice.
 
-ÉËº¦£º½Ï¸ß
-ÌØµã£ºÉÕ»Ù±Á´ø²¢ÖØ´´Ä¾ÄËÒÁ£¬µ«¶ÔÓÚÊ¯
-Í·ÎŞÄÜÎªÁ¦¡£
-°×ÌìÊ§Ğ§
+Damage: High
+Features: Burns bandages and deals
+huge damage to Mummies, but useless
+towards stone
+Breaks during the day
 
-Áé»êÈÛÂ¯Ôø¾­Ò²ÊÇ¸öÒìĞÔÁµ£¬ËûµÄÅ®ÅóÓÑ
-ÊÇÈÛÂ¯£¬µ«×Ô´ÓËı¸úÁË·¢ÉäÆ÷ÒÔºó¾Í¿ªÊ¼
-FFFÁË¡£
+Soul Forge was heterosexual, his
+girlfriend was Furnace. But after 
+getting along with Dispenser, he
+ended up being a member of FFF.
 
 [SILVENSER_DESCRIPTION]
-ÒøÖÊ·¢ÉäÆ÷ÄÜ·¢ÉäÇĞ¸îÈâÌåµÄ·Éµ¶¡£
+Silvenser shoots knives which cut
+flesh.
 
-ÉËº¦£ºÖĞ
-ÌØµã£ºÖØ´´ÑªÈâÖ®Çû¼°º¦ÅÂÒøÆ÷µÄÄ§Îï£¬
-µ«ÎŞ·¨ÉËº¦¼áÓ²µÄÎïÌå
+Damage: Medium
+Features: Deals heavy damage to 
+flesh and mobs which are
+afraid of silver objects, but
+can't deal damage to hard objects
 
-ÒøÖÊ·¢ÉäÆ÷ÊÇ¸öJOJOÃÔ£¬·Éµ¶ÔòÊÇËû×îÉÃ
-³¤µÄ°ÑÏ·¡£ËûÏ²»¶JOJOÀïÃæµÄ¸÷ÖÖÌ¨´Ê¡¢
-¸÷ÖÖÌæÉí¡£ÓĞÊ±ºòËûÒ²»áÄ£·ÂÀïÃæµÄ×ËÊÆ
-¡ª¡ª¾¡¹ÜËûÃ»ÓĞÊÖ¡£
+"I, Silver Silvenser, have a
+dream..."
+
 
 [MAGICHEST_DESCRIPTION]
-Ä§ÊõÏäÔÚÍÌµôÇ°ÃæµÄ½©Ê¬ºó»á±ä³ÉÒ»¸öÄÜ
-Á¿¶¹¡£
+After swallowing a zombie, it turns
+into a Magicandy.
 
-Ä§ÊõÏäÔø¾­ÔÚÏ·°à×ÓÀïÑ§¹ıÒ»µãÄ§Êõ¡£ºó
-À´ËüÈëÁË¶«·½£¬±ã¿ªÊ¼ÒÔ¿ËÀÍ¶÷Æ¤Ë¹Îª±¾
-Ãü¡£Ëû´©ÉÏÁË¿ËÀÍ¶÷Æ¤Ë¹µÄÒÂ·ş£¬×Ô¼ºÒ²
-±äµÃÏñ¸öĞ¡³óÒ»Ñù¡£µ±È»Ëû×î½ü×¼±¸ÏëÏò
-ÓÄÓÄ×ÓÑ§Ï°£¬ÓÚÊÇ±ä³ÉÁËÕâ¸±Ñù×Ó¡£
+Clownpiece was obssessed with
+America after seeing the USA flag
+on the Moon, and Magichest was
+obssessed with it after seeing
+Clownpiece. Now he's all down the
+streets protesting and shouting
+"AMERICA F*#K YEAH" and no one can
+stop him.
 
 [LILY_PAD_DESCRIPTION]
-Ë¯Á«ÔÊĞíÄãÔÚË®ÉÏ·ÅÖÃÆ÷Ğµ¡£
+Lily Pad allows you to place
+contraptions on water.
 
-Ö»ÄÜ·ÅÔÚË®ÉÏ
+Can only be placed on water.
 
-¡°²»Òª½ĞÎÒ¡®ÀòÀòĞØµæ¡¯£¡¡±
+"Why are you making me a gift for
+Sakuya?! I am NOT a lily chest pad!"
 
 [DRIVENSER_DESCRIPTION]
-ÔÚÒ»¸öÇı¶¯·¢ÉäÆ÷ÉÏÔÙ·ÅÖÃÒ»¸öÇı¶¯·¢Éä
-Æ÷ÄÜ¹»Ôö¼ÓÇı¶¯·¢ÉäÆ÷Ã¿´Î·¢ÉäµÄ¼ıÊı¡£
+If you place a Drivenser on top of
+another Drivenser, the number of
+arrows the Drivenser fires will be
+increased by one.
 
-ÌØµã£ºÖ»ÄÜÉı¼¶ËÄ´Î
+Features: Can only be upgraded for
+four times at most
 
-Çı¶¯·¢ÉäÆ÷ÊÇ¸ö¼¼ÊõÕ¬£¬Í¬Ê±Ëü»¹¶®µÃµç
-ÄÔÇı¶¯µÄ×°Åä¡¢¸÷ÖÖÈí¼ş¡¢Ó²¼şµÄĞÔÄÜÒÔ
-¼°±à³ÌÓïÑÔµÈĞÅÏ¢¼¼Êõ¡£×î½üËûÏë×Ô¼º±à
-³ÌÒ»¸öÓÎÏ·À´»¹Ô­Õâ³¡Óë½©Ê¬Ö®¼äµÄÕ½Õù
-£¬µ«ÓĞÈËÒÑ¾­ÇÀÏÈÁË¡£
+Drivenser is a computer geek. It knows 
+how to build a computer, write code, 
+and many other things. He wanted to 
+make a game where you fight zombies 
+with plants, but someone beat him to 
+it.
 
 [GRAVITY_BLOCK_DESCRIPTION]
-ÖØÁ¦·½¿éÄÜ¹»½µµÍÉÏ·½×Óµ¯µÄ¸ß¶È²¢ÄÜÈÃ
-ËüÉÏÃæµÄÖ©ÖëÅÀ²»ÉÏ·ÀÓùÌåÏµ¡£
+Gravity Block can lower the height of
+bullets above it and also prevent
+Spiders from climbing over defensive
+contraptions.
 
-ÌØµã£º²»»á±»½©Ê¬´İ»Ù
+Features: Won't be attacked by zombies
 
-´ÓÇ°ÖØÁ¦·½¿é×øÔÚÒ»¸öÆ»¹ûÊ÷ÏÂ£¬Í»È»Ò»
-¸öÆ»¹ûµôµ½ÁËËüÍ·ÉÏ£¬È»ºóËüÏİ½øÁËµØÀï
-¡ª¡ªÄÇÊÇ¸ö½ğÆ»¹û¡£
+Long long ago, Gravity Block was
+sitting under an apple tree. Suddenly,
+Golden Apple landed on it and sank 
+into the ground.
 
 [VORTEX_HOPPER_DESCRIPTION]
-äöÎĞÂ©¶·ÔÚĞı×ªÊ±»á°Ñ½Ó½üËüµÄËùÓĞ½©Ê¬
-ÍÏÈëË®µ×¡£
+Vortex Hopper pull zombies
+near it down into the water.
 
-Ö»ÄÜ·ÅÔÚË®ÉÏ
-
-äöÎĞÂ©¶·ÊÇ¼üÉ½³ûµÄ´óFans£¬Òò´ËËü³£³£
-Ï²»¶Ñ§×ÅÏñËıÒ»ÑùĞı×ª¡£Ëü×îÏ²»¶µÄÒ»Ê×
-¸èÊÇ¡¶Ğı×ª°É£¬Ñ©ÔÂ»¨¡·¡­¡­ËµÆğÀ´¡­¡­
-Ëü³£³£±»µ±×÷ÍÓÂİ³é¡­¡­
+Can only be placed on water
+"Ring around a roses, a pocket 
+full of posies..."
 
 [PISTENSER_DESCRIPTION]
-»îÈû·¢ÉäÆ÷ÄÜ¹»Éì³¤×Ô¼ºÀ´¹¥»÷¸ß´¦µÄµĞ
-ÈË¡£
+Pistenser is able to lengthen
+itself in order to attack enemies
+high above.
 
-ÌØµã£ºÄÜ¹»¹¥»÷¸ß´¦µÄµĞÈË
+Features: Able to attack enemies
+that are high above the sky.
 
-»îÈû·¢ÉäÆ÷Ôø¾­ÓĞÒ»¶Î²»¹â²ÊµÄÀúÊ·£¬ÄÇ
-Ê±ºòËûµÄÍ·¶¥ÓĞ¸öÂÌÉ«µÄ°ß£¬ÓÚÊÇËûµÄÅó
-ÓÑ¾Í³°Ğ¦ËûÊÇÂÌÃ±×Ó¡£ÏÖÔÚËû°ÑÄÇÒ»¿é»»
-³ÉÁËÕë´ÌÇòµÄ·¢Éä¿Ú£¬Ë³±ã¿ªÁËÒ»ÏÂÄÔ¶´¡£
-ËûÒ»Ö±ºÜÂúÒâÕâ¸öÍ·ĞÍ£¬Ö±µ½ËûÓĞÒ»Ìì±»
-Ë®ÑÍÃ»¡­¡­
+"It's over zombies, I have the high
+ground!" 
 
 [TOTENSER_DESCRIPTION]
-Í¼ÌÚ·¢ÉäÆ÷ÔÚ·¢Éä·ÉïÚµÄÍ¬Ê±»¹»áÅç»ğÉÕ
-ÉË½ü´¦µÄµĞÈË¡£
+Totenser burn enemies that are
+close to it while shooting darts.
 
-ÌØµã£º·ÉïÚÉÏµÄ¼ı¶¾»áÈÃ½©Ê¬¼¡ÈâËÉ³Ú£¬
-½µµÍ¹¥»÷Á¦
+Features: Poison on the darts
+causes muscular relaxation and 
+decreases zombies' damage.
 
-Í¼ÌÚ·¢ÉäÆ÷ÊÇÒ»Î»À´×ÔÓ¡µÚ°²²¿ÂäµÄÀÏĞÖ
-¡­¡­»òÕßËµÊÇ¡°ËüÃÇ¡±¡£ËüÃÇĞÖµÜÁ½¸öÄ¿
-Ç°ÔÚÒ»¸öÂíÏ·ÍÅ½øĞĞÔÓË££¬ÉÏÃæµÄÄÇ¸öÉä
-³öµÄ·ÉïÚÄÜ×¼È·µÄÃüÖĞ495Ã×ÒÔÍâÅ®ÆÍÍ·
-ÉÏµÄÆ»¹ûÊ÷ÉÏµÄºï×Ó£¬ÏÂÃæµÄÄÇÎ»¾­³£°Ñ
-¶ÔÃæµÄ»ğÈ¦ÀïµÄÊ¨×Ó¿¾Êì¡­¡­×î½üËüÃÇÓÖ
-ÔÚ¿ªÊ¼Çì×£Ê²Ã´¡°ÎÑÎè°²Çú°²²¼»ØÓ¡µÚ°²
-Óî¡±½ÚÈÕ¡­¡­
+Totenser comes from an Indian
+clan. They are now joggling at a
+circus. The top guy is able to
+shoot a monkey on an apple tree
+495 metres away, while the bottom
+one can burn lions which are at the
+opposite side of the fire ring to
+death. 
 
 [DREAM_CRYSTAL_DESCRIPTION]
-ÃÎ¾³½á¾§»áÂıÂıµØ»Ö¸´×Ô¼ºµÄÉúÃü¡£
+Dream Crystal heals itself slowly.
 
-ÌØµã£ºÄÜ¹»×ÔÎÒĞŞ¸´
+Toughness: Slightly High
+Features: Able to heal itself
 
-ÃÎ¾³½á¾§ÊÇ³¤ÔÚÃÎ¾³ÊÀ½çµÄÒ»ÖÖË®¾§¡£¾İ
-Ëµ°ÑËü´ø»ØÏÖÊµÊÀ½ç¾ÍÄÜ¹»³¤Éú²»ÀÏ¡£²»
-¹ı²¢²»ÊÇËùÓĞÈË¶¼ÄÜ´ø»ØÀ´Õâ¶«Î÷µÄ£¬¾İ
-ÎÒËùÖª£¬µÃµ½ËüµÄÖ»ÓĞÒ»¸öÖĞ¹úÈË¡£
+Dream Crystal is a crystal from the
+Dream World. It's said that whoever
+is able to bring it back to the real
+world will be able to live for
+eternity. But, not everyone is able
+to do that. All I know is that only
+a random chinese has succeeded.
 
 [DREAM_SILK_DESCRIPTION]
-ÃÀÃÎË¿ÄÜ¹»ÈÃÒ»¸öÆ÷ĞµÏİÈë³ÁË¯£¬ĞÑÀ´ºó
-³öÏÖÒ»¸öÇåÃ÷ÃÎ¡£
+Dream Silk makes a contraption fall 
+asleep. After it wakes up, a Lucid
+Dream would appear.
 
-ÌØµã£ºÒ»´ÎĞÔÊ¹ÓÃ
+Features: Single use only
 
-ÃÀÃÎË¿ÊÇ¸öË¯»õ£¬ËüÃ¿ÌìÕö¿ªÑÛ¾¦×öµÄµÚ
-Ò»¼şÊÂ¾ÍÊÇË¯¾õ¡£ÇÆÇÆËüË¯µÄ£¬°Ñ×Ô¼ºµÄ
-ÀäÈ´Ê±¼äÒ²¸øË¯³¤ÁË¡£
+Dream Silk loves sleeping. The first
+thing it does after opening its eyes
+is go to sleep. Look, its cooldown
+time increased because of this.
 
 [WOODEN_DROPPER_DESCRIPTION]
-Ä¾Çò·¢ÉäÆ÷ÄÜ¹»µ¯Éä³ö¹ö¶¯µÄÄ¾Çò¡£
+Wooden Dropper shoots rolling wooden
+balls.
 
-ÌØµã£ºÄÜ¹»¹¥»÷µ½µÍ´¦µÄ¹ÖÎï
+Features: Able to attack mobs at
+low ground
 
-Ä¾ÇòÍ¶ÖÀÆ÷Ï²°®×ãÇò£¬ËûÔø¶à´ÎÔÚ×ãÇò³¡
-ÉÏµ±·¢ÇòÆ÷¡£ËäÈ»²»ÉÙ´ÎËû¶¼±»µ±³ÉÇòÌß
-½øÇòÃÅ¡£
+Wooden Dropper loves soccer. He used
+to serve on the soccer field, although
+most of the time he was kicked into the
+goal as the ball.
 
 [SPIKE_BLOCK_DESCRIPTION]
-¼â´Ì·½¿éÄÜ¹»ÔúÉËÔÚËüÉÏÃæĞĞ×ßµÄ¹ÖÎï¡£
+Spike Block stabs mobs walking on
+it.
 
-ÌØµã£º²»»á±»Ò»°ã¹ÖÎï¹¥»÷µ½
+Features: Will not be damaged
+by normal mobs
 
-¼â´Ì·½¿é×î½ü¸ÉÆğÁËÕë¾ÄµÄ¹¤×÷£¬ÉúÒâ»¹
-Í¦²»´íµÄ¡£Ëû¸öÈËÒ²ºÜÏ²»¶Õâ¸ö¹¤×÷£¬¾Í
-ËãÔÚË¯¾õµÄÊ±ºòÒ²ÔÚÏë×ÅÕâ·½ÃæµÄÊÂ¡£ÓÃ
-ËûµÄ»°À´Ëµ¾ÍÊÇ£º¡°ÎáºÃÃÎÖĞÔúÈË¡£¡±
+"Why are we still here, just to
+suffer... Every day, I can feel my
+body, my spikes, crushed by vehicles...
+The body I've lost... the comrades I've
+lost... won't stop hurting..."
 
 [STONE_DROPPER_DESCRIPTION]
-Stone dropper can pop up a small
+Stone Dropper can pop up a small
 cobble, or sometimes a boulder.
 
-Feature: have a chance to pop up a 
-knock-back and divisive boulder
+Features: have a chance to pop up a 
+knockback and divisive boulder
 
-Stone dropper is a fan of Terraria.
+Stone Dropper is a fan of Terraria.
 He can find the location of boulder
 traps precisely and quickly every 
 time he goes into the mine. Oh, by 
@@ -549,385 +871,833 @@ the way, he once killed the WOF with
 boulders.
 
 Appendix:
-It has nothing to do with Koishi.
+He has nothing to do with Koishi.
 
 [THUNDER_DRUM_DESCRIPTION]
 Thunder Drum will knock back all 
-enemies on the ground
- and warp their
-row when be drived, but there is a 
-reloading time after using.
+enemies on the ground and change
+their rows when activated, but there
+is a cooldown time after using.
 
-Feature:Invaild for floating enemies 
-or enemies in water 
+Features: Floating enemies or 
+enemies in water are unaffected
 
-Thunder Drum is the envy of Horikawa 
-Raiko, and he hopes to become a 
-tsukumogami like her, and begin his 
-life. But he doesn't know the RPC 
-has been founded.
+Thunder Drum envies Horikawa Raiko. 
+It wants to become a tsukumogami like 
+her and start it's own life.
+
+[GOLDEN_APPLE_DESCRIPTION]
+Golen Apple hypnotises the first
+zombie that attacks it, making it
+fight for you.
+
+Short-circuits in the morning
+
+Golden Apple was sorry about how
+it has hurt Gravity Block, so it
+gave Gravity Block part of its
+skin...and then Gravity Block
+just follows wherever it goes.
+
+[TESLA_COIL_DESCRIPTION]
+Tesla Coil uses lightning to strike
+at enemies nearby.
+
+Damage: High
+
+What the **** is going on with my 
+internet.
+
+(Silver knives which passed Tesla
+Coil will be electrified, dealing
+area damage.)
+
+[STONE_FENCE_DESCRIPTION]
+Stone Fence protects the contraption
+inside it against damages, and also
+explosions for non-tall contraptions.
+
+Toughness: High
+
+Obsidians are harder than stones, 
+but the durability of Stone Fence
+is the same as that of Obsidian.
+It's not strange at all, that 
+obsidians in real life is as fragile 
+as glass.
+
+(When you are using the iron pickaxe,
+targetting at the bottom will mine the 
+Stone Fence, targetting at the top will
+mine the contraption inside it. Same
+for power-ups.)
+
+[GIANT_BOWL_DESCRIPTION]
+Giant Bowl stores power-ups. After 
+some time, it produces one new
+starshard as interest.
+
+Features: Destroying the Giant
+Bowl or activate it with a gear will
+return the stored power-ups.
+
+Wait, isn't this a basin?
+
+[NOTE_BLOCK_DESCRIPTION]
+Note Block is able to shoot notes 
+which bounce between itself and mobs.
+
+Features: Notes' damage will
+decrease after hitting an enemy.
+Restores damage when hitting Note
+Block.
+
+He loves singing, dancing and rapping,
+but not basketball - he's the ball in
+every game.
+
+[GRAVITATION_BOMB_DESCRIPTION]
+Gravitatiion Bomb throws out a
+gravitation bomb after activation
+and pulls nearby enemies towards itself.
+
+Gravitation Bomb is a game anchor.
+Except that it mainly choose Zarya,
+Gravitation Bomb goes along with others
+easily. It has a lot of crazy fans, and
+the number of people watching his live
+streams are in the thousands. I'm gonna 
+go catch his stream when I'm done writing 
+this.
+
+[DOUBLENSER_DESCRIPTION]
+Doublenser can shoot double the amount
+of arrows backwards while shooting
+forwards.
+
+At night, Doublenser received a phone
+call.
+"I am Mary. I am right in front of your
+house."
+Doublenser angrily opened the door
+without hestitation, "WHERE ARE YOU!"
+He called the number again.
+"I'm... I'm Mary"
+"WHERE THE F*** ARE YOU AT"
+"At the train statio-"
+"AND GOODBYE TO ANYONE STANDING IN
+DOUBLENSER'S WAY, BRRRRR WHEN HE TAKES
+ON 6 JAPANESE SPIRITS BEHIND WITH AN
+ARROW BACKSTAB AT THE WWE SUUUUPER
+SLAMM."
+
+[DEVOURER_DESCRIPTION]
+Devourer shreds a spawner.
+
+Breakfast: spawners
+Lunch: spawners
+Snack: spawners
+Dinner: spawners
+Midnight snack: spawners
+He's addicted to spawners as
+you can see...
+
+[NECROTOMBSTONE_DESCRIPTION]
+Necrotombstone spawns Skeleton
+Warriors to fight for you.
+
+Skeleton Warriors' Toughness:
+Higher
+
+"The killer has been found! He's in
+Live Room No. 1551 of Douxia!
+Everyone boo him!"
+
+[LIGHTNING_ORB_DESCRIPTION]
+Lightning Orb provides relatively
+high defense and also absorbs
+enemies' projectiles.
+
+Toughness: Higher
+
+In the Far East, a sorceress
+developed this kind of spell, nicknamed
+'The Shocking Balls'. The process of
+these 'balls' absorbing the part of
+the damage is called 'Getting Hit in
+the Balls'. Zombies will be 'Chewing the
+Balls' once encountering it, and when
+it's eaten that means 'The Balls have
+been Busted'.
+
+[HELL_FIRE_DESCRIPTION]
+Arrows which pass through Hell
+Fire would be lit up and deals double
+damage and also do minor damage
+to enemies nearby.
+
+Hell Fire is such a grumpy guy!!! No
+wonder what he says there must be
+at least three exclamation marks
+after the sentence!!! The word he
+hates the most is "total explosion"!!!
+His favourite line is 
+"HELL FIRE!!!!!!!!!!!!!!!!!!!!!!!!!!"
+
+[DESIRE_POT_DESCRIPTION]
+Desire Pot duplicates power-ups of
+enemies.
+
+Listen, mortal, I can make three of
+your wishes come true.
+
+What? You want infinite treasures?
+Deal!
+What? You want ultimate wisdom?
+Deal!
+What? You want me to use a support
+character?
+
+Nope.
 
 [SNIPENSER_DESCRIPTION]
-¾Ñ»÷·¢ÉäÆ÷ÄÜ¹»È«·½Î»·¢Éä¸ßËÙ¼ı¡£
+Snipenser shoots homing arrows all
+across the battlefield.
 
-ÌØµã£ºÈ«·½Î»Éä»÷
+Must be planted on Dispenser
+Specialties: Shoots all across the
+battlefield
 
-¾Ñ»÷·¢ÉäÆ÷¿á°®ÍæFPSÀàÓÎÏ·£¬Ëü×îÉÃ³¤
-ÓÃµÄÓ¢ĞÛÊÇ°²ÄÈ£¬×îÏ²»¶µÄÒ»°ÑÇ¹ÊÇAWP¡£
-´åÃñÔø¿äËüÊÇ¡°°Ë°ÙÀï¿ªÍâÒ»Ç¹¸Éµô½©Ê¬
-µÄ¾Ñ»÷ÊÖ¡±¡­¡­×îºóÒ»ÌõÖ»²»¹ıÊÇºúÖß°Õ
-ÁË¡£
+Snipenser loves playing FPS style
+game, although he only uses 
+snipers. Some villagers has
+claimed that "it's a sniper
+which can one-shot zombies within
+800 metres"...but, that's made up.
 
 [ANTI_GRAVITY_BLOCK_DESCRIPTION]
-·´ÖØÁ¦·½¿éÄÜ¹»´µ·ÉÉÏ·½¹ÖÎïµÄ×°±¸¡£
+Anti-Gravity Block blows away mobs'
+armor above it.
 
-ÌØµã£º²»»á±»½©Ê¬¹¥»÷µ½
+Must be planted on Gravity Block
+Features: Won't be attacked by 
+zombies
 
-·´ÖØÁ¦·½¿é´ÓÀ´²»ÔÚÓêÌì³öÃÅ£¬ÒòÎªËü³ö
-ÃÅ¾ÍÒª°¤À×Åü¡£ÌıËµËüÔø¾­ÓĞ¸öÅóÓÑ£¬ÊÇ
-¸öÓêÉ¡£¬²»¹ıÏÖÔÚÃ²ËÆ±»Ò»¸ö½Ğ×öSCPµÄ
-×éÖ¯ÊÕÑøÁË¡£
+Anti-Gravity Block never leaves
+home when it's raining as it's
+usually struck by lightning. It's
+said that it once has an umbrella
+friend but it seems that it was
+taken away by an organisation
+called SCP.
 
+[GOLDEN_DROPPER_DESCRIPTION]
+Golden Dropper is able to shoot
+golden balls that create emeralds
+when bouncing between groups of 
+enemies.
+
+Must be planted on Wooden Dropper
+
+This guy was a Wooden Dropper,
+until a dude named Midas touched
+him.
+
+[DIAMOND_SPIKES_DESCRIPTION]
+Diamond Spikes can destroy several
+vehicles, also deal double damage
+towards enemies that are walking
+on it.
+
+Must be planted on Spike Block
+Features: Destroy several
+vehicles
+
+Diamond Spikes hates it whenever
+his team is the attacker during
+Escort in Overwatch. Every time his
+teammates complain about why he
+didn't get the payload, and they
+always end in defeat. It's not
+strange at all that Diamond Spikes
+hates vehicles.
+
+[ANVIL_DESCRIPTION]
+Anvil squashes mobs below it and do
+its role as an temporary barrier.
+
+Toughness: Higher
+
+Finally somebody found my description!
+
+[COMMAND_BLOCK_DESCRIPTION]
+Command Block allows you to bring
+two of the same contraptions onto
+the battlefield.
+
+Has dreams of transforming into
+Sailor Moon and *command* all
+sorts of magical spells.
 
 [ZOMBIE_DESCRIPTION]
-½©Ê¬»áÔÚËÀµôÖ®Ç°Ò»Ö±³åÏòÄãµÄÄÔ×Ó¡£
+Zombies will run towards your house
+until they're defeated.
 
-ÄÍ¾Ã£ºÖĞµÈ
-ËÙ¶È£ºÖĞµÈ
+Toughness: Average
+Speed: Average
 
-ÔÚÉÏÒ»´ÎÊ¬½ç´óÕ½Ê§°Üºó£¬½©Ê¬ÔÚÇ½½ÇÀï
-×öÁËÈıÌìÈıÒ¹µÄ·´Ê¡¡£ºóÀ´Ëû¿ªÊ¼¶ÍÁ¶×Ô
-¼º£¬ÏëÈÃ×Ô¼º±äµÃ¸üÇ¿ÒÔ³Ôµ½¸ü¶àµÄÄÔ×Ó¡£
-ÏÖÔÚµÄËû¿´ÆğÀ´¡­¡­ºÃ°É»¹ÊÇÃ»±ä¡£
+After the failure of the last
+Zombie War, the Zombie reflected
+in the corner for three days three
+nights. Later, he began to exercise
+himself, trying to be stronger to
+eat more brains. Now he looks... well,
+he hasn't changed a bit.
 
 [LEATHER_HAT_ZOMBIE_DESCRIPTION]
-Æ¤Ã±½©Ê¬ÓµÓĞÄÜµÖ¿¹×Óµ¯µÄÆ¤Ã±»¤¼×¡£
+Leather Hat Zombies have leather hat
+armor that resists bullets.
 
-ÄÍ¾Ã£º¸ß
-ËÙ¶È£ºÖĞµÈ
+Toughness: High
+Speed: Average
 
-Ëæ×ÅÊ±´úµÄ·¢Õ¹£¬Æ¤Ã±ÒÑ¾­Öğ½¥µ­³öÁËÈË
-ÃÇµÄÊÓÏß¡£µ«ÈÔÓĞÒ»Ğ©½©Ê¬ÔÚ¼áÊØ×ÅÆ¤Ã±¡£
-µ±ÎÊ¼°ÎªÊ²Ã´Ê±£¬ËûÃÇ×Ü»áËµ£º¡°Íæ¸öÓÎ
-Ï·»¹BBÉ¶£¡¡±
+Throughout the development of time,
+leather hats have gradually faded
+out of people's sights. But there are
+still some zombies holding onto their
+leather hats. When asked why, they
+always say, "No leather hats no pp"
 
 [IRON_HELMETED_ZOMBIE_DESCRIPTION]
-Ìú¿ø½©Ê¬µÄÌú¿ø¸øËûÌá¹©ÁË¼«¸ßµÄ·À»¤¡£
+The iron helmet of the Iron Helmeted
+Zombie provides him with extremely high
+protection.
 
-ÄÍ¾Ã£º¼«¸ß
+Toughness: Extremely High
 
-´÷×ÅÌú¿øµÄ½©Ê¬ºÃÏñÊÇÉúÇ°ÊÇ¸öÕ½Ê¿Ò»Ñù
-£¬ÆäÊµ²»ÊÇ£¬ËüÖ»ÊÇ±È½ÏÓĞÖÇÉÌ¶øÒÑ¡£
+A zombie wearing an iron helmet seems
+to be a warrior in his lifetime, but
+it's not like that, he just has higher IQ.
 
 [FLAG_ZOMBIE_DESCRIPTION]
-Ò¡Æì½©Ê¬µÄ³öÏÖ±êÖ¾×ÅÒ»´ó²¨¹ÖÎïµÄµ½À´¡£
+The appearance of flag-holding zombies
+marks the arrival of a large wave of
+zombies.
 
-ÄÍ¾Ã£ºÖĞµÈ
+Toughness: Average
 
-µ±Ëû±»ÊÚÓèÆìÖÄÊ±£¬Ëû¸Ğµ½ÎŞ±ÈµÄÈÙĞÒºÍ
-½¾°Á¡£Ëû¾õµÃ×Ô¼º×÷Îª½©Ê¬µÄÁìµ¼ÓµÓĞÖÁ
-¸ßÎŞÉÏµÄµØÎ»£¬±ãÎŞÊ±ÎŞ¿Ì²»Æ®Æ®È»¡£È»
-¶øËû²»ÖªµÀËûµÄ±³ºóÓĞ¶àÉÙÈËÔÚ³°Ğ¦ËûÊÇ
-¸öÈâ¶Ü¡£
+When he was awarded the flag, he felt
+extremely honored and proud. He felt as
+if he was the leader of the zombies, he
+had the supreme position, and he
+fluttered all the time. However, he
+didn't know how many zombies behind him
+were laughing at him as a meatshield.
 
 [SKELETON_DESCRIPTION]
-÷¼÷ÃÄÜ¹»ÔÚÇ°Ïß³¯ÄãµÄÆ÷ĞµÉä»÷¡£
 
-ÄÍ¾Ã£ºÖĞµÈ
-¼ıÊ¸ÉËº¦£º¸ß
-ÌØµã£ºÎŞ·¨ÉäÖĞ²¢ÎŞÊÓµÍ°«Æ÷Ğµ
+Skeletons can shoot arrows at your
+rightmost contraption.
 
-÷¼÷ÃÒ»×åÓµÓĞ×ÅºÜ¸ßµÄ¼ıÊõÔìÒè¡£ÎÒÔøÇ×
-ÑÛ¿´¼ûÒ»Ö»÷¼÷ÃÉäÖĞÒ»Í·ÊìË¯µÄÀÇ£¬Ã»Éä
-ËÀ£¬µ¹ÉäĞÑÁË¡£
+Toughness: Average
+Arrow Damage: High
+Features: Unable to shoot and ignore
+low-height contraptions
+
+Skeletons possess high archery
+accomplishments. I saw with my own eyes
+that one of them shot a sleeping wolf,
+but it didn't die, it WOKE.
 
 [GHOST_DESCRIPTION]
-ÓÄÁéÄÜ¹»ÔÚÒşÉíµÄÇé¿öÏÂ´©¹ıÄãµÄÆ÷ĞµºÍ
-×Óµ¯¡£
-ÄÍ¾Ã£ºÖĞµÈ
-ÌØµã£ºÒşĞÎ×´Ì¬ÏÂÎŞÊÓÆ÷ĞµºÍ×Óµ¯
-Èõµã£º±»¹âÕÕµ½Ê±»áÊ§È¥ÒşÉíĞ§¹û
+Ghosts can fly through your contraptions
+and bullets in stealth.
+Toughness: Average
+Features: Ignore contraptions and
+bullets in stealth
+Weakness: Lose invisibility when
+illuminated
 
-µ±Äã×ßÒ¹Â·Ê±Ìıµ½ÓĞÈËº°ÄãµÄÃû×Ö£¬Ç§Íò
-±ğ»ØÍ·£¬²»È»¾Í»áÓĞÓÄÁé¡ª¡ª±»ÄãÏÅËÀÁË¡£
+When you walk at night, when you hear
+someone calling your name, don't look
+back, otherwise there'll be ghosts -
+and they'll be scared to death.
     
 [GARGOYLE_DESCRIPTION]
-Ê¯Ïñ¹íÄÜ¹»½«Åöµ½µÄÊ¯¹×±äÎªÁíÒ»¸öÊ¯Ïñ
-¹í¡£
+Gargoyles can turn the sarcophagus they
+encounter into another Gargoyle.
 
-ÄÍ¾Ã£º¼«¸ß
-Èõµã£º³å»÷»îÈû
+Toughness: Extremely High
+Weakness: Impiston
 
-¡°JOJOÎÒ²»×öÈËÀ²£¡¡±¡°ÄãTM±¾À´¾Í²»ÊÇ
-ÈËºÃÃ´£¡¡±
+"I'M THROWING AWAY MY HUMANITY, JOJO!!!"
 
 [MUMMY_DESCRIPTION]
-Ä¾ÄËÒÁÄÜ¹»·¢Éä±Á´ø²ø×¡ÄãµÄÆ÷Ğµ¡£
+Mummies can fire bandages around your
+rightmost contraption.
 
-ÄÍ¾Ã£º½Ï¸ß
-Èõµã£ºÁé»êÈÛÂ¯
-
-ÄÇÊÇÎ´À´µÄÒ»¸öÊ±´ú¡£ÔÚÕâ¸öÊ±´ú£¬ĞÇÇò
-ÂÃĞĞÔÚÈ«ÓîÖæ¶¼·Ç³£Á÷ĞĞ£¬Í¬Ê±ÈËÃÇ¿ñÈÈ
-µÄÃÔÉÏÁË±Á´ø¡£ÏÖÔÚÄãËù¿´¼ûµÄ¾ÍÊÇÄÇĞ©
-¼Ò»ïÃÇ¡£
+Toughness: Higher
+Weakness: Soul Forge
+He comes from the future. In the
+future, planet travel is very popular
+throughout the universe, and people are
+crazy about bandages. This is the result
 
 [WEREWOLF_DESCRIPTION]
-ÀÇÈË»áÔÚÊÜÖØ´´ºó±©×ß±ä³ÉÀÇ¡£
+A Werewolf will turn into a wolf after
+being hit hard.
 
-ÄÍ¾Ã£º¸ß
-ÌØµã£º°ëÑªºó±ä³ÉÀÇ£¬ËÙ¶ÈºÍ¹¥»÷Á¦ÌáÉı
-Èõµã£ºÒøÖÊ·¢ÉäÆ÷
+Toughness: High
+Features: becomes a wolf when reaches
+50% HP, speed and attack power increases
+Weakness: Silvenser
 
-ÀÇÈË²»ÊÇÓÉÈË±äÀ´µÄ£¬ËüÃÇÖ»ÊÇ³É¾«ÁË¶ø
-ÒÑ¡£
+Werewolves are just normal wolves 
+who learned how to walk. Don't ask.
 
 [SPIDER_DESCRIPTION]
-Ö©ÖëÄÜ¹»ÅÀ¹ıÄãµÄ·ÀÓùÌåÏµ¡£
+Spiders can climb through your defenses.
 
-ÄÍ¾Ã£ºÖĞµÍ
-ËÙ¶È£º¿ì
-ÌØµã£ºÄÜ¹»ÅÀ¹ı·ÀÓùĞÔÆ÷Ğµ
+Toughness: Medium-Low
+Speed: High
+Features: Ability to climb over
+defensive contraptions
 
-As everyone knows,Ö©Öë·Ç³£likeÉÏÍø¡£
-ËûÓĞÒ»¸öuserÃû½Ğ¡°ËÄ°Ù´óÂè¡±£¬²¢ÇÒÈÈ
-°®ÍøÉÏµÄeverything.However,µ±ËûµÄÌû
-×Ó±»deleteµÄÊ±ºò£¬×ÜÊÇ»áË¢ÆÁ°ãµÄask£º
-¡°Ìû×Ó¾¿¾¹È¥ÄÄ¶ùÁË£¿¡±
+Spiders love the internet. They'd watch
+livestreams all the way to the end, and
+read every single flying text on
+bilibili. Occasionally, they'd raid the
+comment section with their future spider
+friends, Bug Bot Imps, but it never went
+well.
 
 [CAVE_SPIDER_DESCRIPTION]
-¶´Ñ¨Ö©Öë²»ÄÜÅÀ¹ıÆ÷Ğµ£¬µ«ÊÇ¿ÉÒÔÓÎÓ¾¡£
+Cave Spiders cannot climb over the
+contraptions, but they can swim.
 
-ÄÍ¾Ã£ºµÍ
-ËÙ¶È£º¿ì
-ÌØµã£º²»»á±»Ò»°ã¸ß¶ÈµÄ×Óµ¯´òÖĞ
+Toughness: Low
+Speed: High
+Features: Will not be hit by bullets of
+normal height
 
-¶´Ñ¨Ö©ÖëºÍÖ©ÖëÊÇÒ»¶Ô¸çÁ©£¬ËûÃÇÏ²»¶ÅÀ
-É½ÉæË®£¬Óö¼ûÉ½¾Í¸ç¸ç±³×ÅµÜµÜÅÀ£¬Óö¼û
-Ë®¾ÍµÜµÜ´ø×Å¸ç¸çÓÎ¡£µ±ËüÃÇÖÕÓÚµ½´ïÄ¿
-µÄµØÊ±£¬²Å·¢ÏÖËûÃÇ²»ÖªµÀ×Ô¼ºÔÚÄÄ¶ùÁË¡£
+Cave Spiders and Spiders together are
+the best bros. They like climbing
+mountains and wading. When they meet
+mountains, the bros climb on their
+backs. When they meet water, they take
+their comrades to swim together. When
+they finally reached their destination,
+they realized they didn't know where
+they were.
 
 [GHAST_DESCRIPTION]
-¶ñ»êÄÜ¹»·ÉÔÚÌìÉÏ²¢¶ÔÄãµÄÆ÷Ğµ½øĞĞºäÕ¨¡£
+Ghasts can fly in the sky and bombard
+your contraptions.
 
-ÄÍ¾Ã£ºµÍ
-ËÙ¶È£ºÖĞµÈ
-ÌØµã£º²»»á±»Ò»°ã¸ß¶ÈµÄ×Óµ¯´òÖĞ
+Toughness: Low
+Speed: Average
+Features: Will not be hit by bullets of
+normal height
 
-################¹«¸æ#################
-¡¤±¾µØÓüÉúÎïÕ¹ÀÀ¹İÊÕÂ¼¸÷ÖÖÑùÊ½µÄµØÓü
-ÉúÎï£¬°üÀ¨¶ñ»ê¡¢½©Ê¬ÖíÈË£¨È±»õ£©¡¢
-µòÁé÷¼÷ÃµÈ¡£
-¡¤½ûÖ¹ÒÔÒ»ÇĞ·½Ê½´¥ÃşµØÓüÉúÎï
-¡¤½ûÖ¹ÅÄÕÕ
-¡¤½ûÖ¹Ïò¶ñ»êÍ¶Ê³×êÊ¯Í·¿ø
+##############ANNOUNCEMENT#############
+Â· Local Hell Creature Exhibition Hall
+contains various types of hell
+creatures, including evil spirits,
+zombie pigmen (out of stock), wither 
+skeletons, etc
+Â· Do not touch
+Â· No photography
+Â· Do not feed diamond helmets to evil
+spirits
 
 [MOTHER_TERROR_DESCRIPTION]
-¿Ö²ÀÖ®Ä¸»á½«ËüµÄÂÑ²úµ½¹ÖÎïµÄÑªÈâÖ®Çû
-Àï¡£
+The Mother Terror will lay its eggs
+into the monster's flesh and blood.
 
-ÄÍ¾Ã£ºÖĞµÈ
-ËÙ¶È£º¿ì
-ÌØµã£ºÈÃÅöµ½µÄ»îÎï±»¼ÄÉú
+Toughness: Average
+Speed: High
+Features: The flesh and blood body
+it encounters will be parasitic
 
-¿Ö²ÀÖ®Ä¸×ÜÊÇ¶ÔÃ¿ÖÖÊÂÎïµÄÃû×Ö¹¢¹¢ÓÚ»³£¬
-ËıÎª×Ô¼ºµÄÃû×ÖÏëÁËºÃ°ëÌì£¬ÒÔÇ°¾ÍÏë¹ı
-ºÃ¶àºÃ¶àÃû×ÖÀıÈç¡°Ú¤ºÓÒ¹²æ¡±¡¢¡°ÒìĞÎ
-³æÄ¸¡±¡¢¡°ÑªÈâ¸´ÉúÕß¡±¡¢¡°¹Öµ®Ä§¡±Ö®
-ÀàµÄ£¬ºóÀ´ËıÖÕÓÚ¶¨ÏÂÀ´¸öÃû×Ö¡ª¡ªÕâ»¹
-ÊÇËıµÚ4135¸öº¢×ÓÌæËıÏë³öÀ´µÄ¡£
+The Mother Terror was always bitter
+about the names of everything. She had
+thought about her own name for a long
+time. The ideas were "Alien Worm",
+"Flesh Reborn", "Grotesque", and so on.
+Now she finally has a name - her 4135th
+child came up with it.
 
 [PARASITE_TERROR_DESCRIPTION]
-¿Ö²À¼ÄÉú³æÔÚÉú³¤³ÉÊìÖ®ºó»áËºËéËŞÖ÷µÄ
-ÉíÌå×ê³öÀ´¡£
+The Parasite Terror will shred the
+host's body and grow out after it
+matures.
 
-ÄÍ¾Ã£º±ä»¯
-ËÙ¶È£ººÜ¿ì
-ÌØµã£ºÉúÃü»á¸ù¾İ¼ÄÉúµÄÊ±¼ä¶ø¶¨
+Toughness: Variable
+Speed: High
+Features: Life will depend on the time
+of parasitism
 
-¿Ö²À¼ÄÉú³æÓĞ¸öÔ¶·¿±íÇ×£¬ÄÇÖÖ¼ÄÉú³æ³¤
-µÃÏñÒ»Ìõ´ø×ÅÕâÕÅÁ³µÄ°×É«µÄÈä³æ¡£ÄÇĞ©
-¼Ò»ï²»Í¨¹ıÉ¶ÂÑÉ¶ÓĞĞÔÉúÖ³²úÉúµÄ£¬ÆäÊµ
-¾ÍÊÇÈËÌåÄÚĞÄµÄ¿Ö¾åÊµÌå»¯µÄÑù×Ó¡£Áí
-Íâ¡­¡­ÄÜÈÃÈË¿Ö¾åÊµÌå»¯µÄÈË¡­¡­Ãû×ÖºÃ
-Ïñ½ĞÅ·À¼¡­¡­ËãÁËÄÇ¼Ò»ï¸úÕâÖÖÖ©ÖëÃ»°ë
-Ã«Ç®¹ØÏµ¡£
+The Parasite Terror has a distant
+cousin, which looks like a white worm
+with this face. Those guys donâ€™t have
+sex and reproduction through eggs, 
+in fact, the physical fear of the
+human body looks like it. In addition...
+someone who can scare people in
+reality... the name seems to be
+Oran... forget it, it has nothing to do
+with this spider.
 
 [REVERSER_DESCRIPTION]
-·´ÄæÕß·¢ÉäµÄ¾«ÉñÇòÌå»áÈÃÄãµÄÆ÷ĞµÅÑ±ä¡£
+The psychic sphere fired by the
+mesmerizers will make your contraptions
+fight against you.
 
-ÉúÃü£ºÉÔ¸ß
-ËÙ¶È£ºÉÔÂı
-ÌØµã£º²»ÊÜ»ğµÄÉËº¦
+Toughness: Slightly High
+Speed: Slightly Slow
+Features: immune to fire
 
-·´ÅÑÕßÃÇÔø¾­µÄÍ³ÁìÃûÎªÔúêãÌØ¡£ËûºóÀ´
-ÒòÎªÄªĞëÓĞµÄ×ï¶ø±»´òÈëÀÎÓü¡£ÌÓÍÑºóµÄ
-Ëû½¨Á¢ÆğÁË×Ô¼ºµÄ¾ü¶Ó£¬µ«ºóÀ´ÈÔÃ»ÓĞµĞ
-¹ıµØÓüÒªÈû¡£ºóÀ´ÕâÖ§¾ü¶Ó¹éÊôÓÚÁËµØÓü
-ÆïÊ¿ÍÅ¡£
+The mesmerizers were once ruled by Zhalat.
+He was later jailed for unfounded sin.
+After escaping, he set up his own army,
+but he still couldn't defeat the Hell
+Fortress. This army later belonged to
+the Hell Knights.
 
 [BERSERKER_DESCRIPTION]
-¿ñÕ½Ê¿ÔÚËÀºó»áÒı·¢¾çÁÒµÄ±¬Õ¨¡£
+Berserkers cause a violent explosion
+when they die.
 
-ÉúÃü£ºÖĞµÈ
-ËÙ¶È£º¿ì
-ÌØµã£º²»ÊÜ»ğµÄÉËº¦
+Toughness: Average
+Speed: High
+Features: immune to fire
 
-¶÷²¼ÀÕÄ·¡¤°²ÄÈËùÑµÁ·µÄÒ»Ö§¾ü¶Ó¡£ËıÊÇ
-Ò»Ö»ÒòÎªÏÂ½çÖ®ĞÇ¶ø»Ã»¯³ÉÈËĞÍµÄÁÒÑæÈË¡£
-¾ÍµòÁé÷¼÷ÃÃÇËùËµ£¬Ëı¼òÖ±¾ÍÊÇ±©ìåµÄ´ú
-±í¡£·è¿ñÆËÏòµĞÈËµÄ¿ñÕ½Ê¿ÃÇÓÀÔ¶¶¼ÊÇµĞ
-ÈËĞÄÖĞµÄ¿Ö¾å¡£
-¿â¶û¡¤Öä²¢²»Ï²»¶ÕâĞ©¼Ò»ï£¬ËûÔøËµ¹ı£º
-¡°Õâ¶«Î÷»¹ÊÇÈÓµ½Ò»±ß±È½ÏºÃ¡£¡±
+An army trained by Emblem Anna. She's a
+flame-like creature who transformed into
+a human because of the Nether Star.
+According to the Wither Skeletons, she's
+simply a representative of violence.
+Berserkers who are mad at the enemy are
+always the fear in the enemy's heart.
+Cuerzor doesn't like these guys, he
+once said, "It's better to throw this
+thing aside."
 
 [DULLAHAN_DESCRIPTION]
-ÎŞÍ·ÆïÊ¿ÔÚÔ½¹ıÆ÷ĞµµÄÍ¬Ê±»¹»á¸øÓèÄã±¬
-ÁÑÍ·Â­µÄ´ò»÷¡£
+Dullahans will leave their heads while
+bypassing a contraption, then carry
+out a triple attack onto your
+defenses.
 
-ÉúÃü£º¸ß
-ËÙ¶È£º¿ì£¬¶øºóÂı
-ÌØµã£º²»ÊÜ»ğµÄÉËº¦£¬µ«º¦ÅÂ½ğ
+Toughness: High
+Speed: Fast, then Slow
+Features: Passes the first contraption
+encountered, immune to fire
+Weaknesses: Golden Apple, Gravity
+Block
 
-¿â¶û¡¤ÖäËùÑµÁ·µÄËû×î½¾°ÁµÄÒ»Ö§¾ü¶Ó¡£
-Ã¿¸öÎŞÍ·ÆïÊ¿¶¼ÓĞ×Å×îÇ¿µÄÌå¸ñºÍÕ½¶·Á¦¡£
-²»ÊÇÃ¿¸öµòÁé÷¼÷Ã¶¼ÄÜ¸îÏÂ×Ô¼ºµÄÍ·µÄ£¬
-Ò»°ã÷¼÷ÃÕâÑùÖ»»á¶ªµô×Ô¼ºµÄĞÔÃü¡£
+The Dullahans are Cuerzor's strongest
+soldeirs. Every one of these headless
+knights has the strongest physique
+and combat effectiveness.
 
 [HELL_CHARIOT_DESCRIPTION]
-µØÓüÕ½³µ×°ÔØ×ÅÁé»êÉ³ÍõµÄ¹×²Ä£¬²¢ÄëËé
-Í¾ÖĞµÄÆ÷Ğµ¡£
+The Hell Chariot is loaded with the
+coffin of the Soul Sand King, and
+crushes any contraption on the way.
 
-ÉúÃü£ººÜ¸ß
-ËÙ¶È£ºÖĞµÈ
-ÌØµã£º±¬Õ¨ºó»á³öÏÖÁé»êÉ³Íõ
-Èõµã£ºµç
+Toughness: High
+Speed: Medium
+Features: Anubisand appears after
+explosion
+Weakness: Spike Blocks
 
-µØÓüÀïµÄºÚ¿Æ¼¼ÖÆÔìÊ¦Ê·µÙ·ÒÒ¯ÖÆÔì¡£Óµ
-ÓĞ²»´íµÄ×°ÔØÁ¦ºÍÈÍĞÔ¡£²»¹ıÒòÎªÒ»Ğ©È±
-Ïİ¶øÌØ±ğÅÂµç¡ª¡ªÖÁÉÙ¿â¶û¡¤ÖäÊÇ²»¸Ò×ø
-µÄ¡£
+Made by Grandpa Steve of the Black
+Tech Manufacturer in Nether, has
+good loading power and toughness.
+However, due to some defects, debris
+on the ground will be caught
+in the engine and then damage the
+entire chariot.
 
 [ANUBISAND_DESCRIPTION]
-Áé»êÉ³ÍõÔÚÌìÉÏ·ÉĞĞµÄÊ±ºò»áÕÙ»½³öÁé»ê
-É³µ²×¡ÄãµÄ×Óµ¯¡£
+Anubisand the Soul Sand King will
+summon Soul Sand to block your
+bullets while flying in the sky.
 
-ÌØµã£ºÄÜ¹»·ÉĞĞ
+Features: Capable of flying
 
-ÕâĞ©¡°÷¼÷Ã¡±Êµ¼ÊÉÏ²¢²»ÊÇµòÁé÷¼÷Ã£¬Ëü
-ÃÇÊÇÓÉÍ³ÖÎÁé»êÉ³Ä®µÄË¹±¾À­°´ÕÕ×Ô¼ºµÄ
-Ä£Ñù£¬ÓÃÁé»êÉ³ÉÕ³ÉµÄÌÕÈËÅ¼°ÕÁË¡£
+These "skeletons" are not actually
+Wither Skeletons. They are pottery
+puppets made by Spurnah, who rules
+the desert of souls, according to
+their own appearance.
+
+[REFLECTION_BARRIER_ZOMBIE_DESCRIPTION]
+Reflection Barrier Zombies reflect
+the same damage when a bullet hits
+the barrier to counterattack.
+
+Toughness: High
+Weakness: Note Block
+
+By the holy decree of this meme:
+"ur mom gay"
+This barrier shall dispel all
+immunities, reflect no u, reverse
+all cards, and destroy all shields.
+Using Note Block makes it even 
+gayer.
+
+[SPELL_ZOMBIE_DESCRIPTION]
+Spell Zombies can heal when they're
+attacked.
+
+Toughness: Average
+
+Y'know, as long as you write
+anything on that talisman, Spell
+Zombie will do what it says. For
+example... write "Don't do what
+this paper says".
+
+[WICKED_HERMIT_ZOMBIE_DESCRIPTION]
+Wicked Hermit Zombie will summon a
+Spell Zombie, and when it's killed,
+Wicked Hermit Zombie will bypass
+your defenses to attack from the
+back.
+
+Toughness: Average
+Weakness: Doublenser
+
+The Wicked Hermit Zombie has never
+been able to understand. Did it
+become a wicked hermit before it
+died, or after it died? But this
+isn't important to him, he only
+yearns for the immortal life of the
+immortals, that's all.
+
+...Ok?
+
+[SHIKAISEN_ZOMBIE_DESCRIPTION]
+Shikaisen Zombies will be
+resurrected from their own
+pots after death.
+
+Toughness: Higher
+
+Shikaisen refers to the way to
+transfer your soul into an item and
+wait for a suitable time to reshape
+the body and resurrect it.
+In other words, these unlucky eggs
+should be able to become immortals.
+
+[EMPEROR_ZOMBIE_DESCRIPTION]
+The Emperor Zombie gains damage
+resistance when there are multiple
+monsters on the battlefield, and
+these monsters can resist lethal
+damage.
+
+Toughness: Average
+Resistance: 10% resistance per
+monster
+
+He's not actually an emperor,
+he just has a really convincing 
+costume.
+
+[HACKER_DESCRIPTION]
+Hackers can use hacking techniques
+to hack your contraptions, steal
+ME or even steal money.
+
+Weaknesses: Magnet Blocks,
+electrical attacks
+
+The Hacker and the Drivenser
+graduated from the same high
+school, and both received a
+technician certificate in college.
+After college, they parted ways,
+Drivenser to studying machinery,
+and the Hacker became a hacker
+specialized in attacking others - 
+even though Drivenser repeatedly
+advised him not to do so.
+
+[SAMURAI_SPIRIT_DESCRIPTION]
+Samurai Spirit turns an ordinary
+zombie into a Samurai Spirit
+after death.
+
+Toughness: High
+
+Speaking of which you may not
+believe, he used to be the uncle
+on the well-known recruitment
+poster "I Want You For Minecraft
+Army".
 
 [FURNACE_MINECART_DESCRIPTION]
-¶¯Á¦¿ó³µ»áÔÚ½©Ê¬Í»ÆÆÄãµÄ·ÀÏßºóÉ±ËÀÒ»
-ÁĞµÄ½©Ê¬£¬ÖØĞÂ¸øÄãÒ»´Î»ú»á¡£
+Furnace Minecarts will kill an
+entire row of zombies after
+the zombies break through your
+line of defense, giving you
+another chance.
 
-ÕâÖÖ¶¯Á¦¿ó³µÓĞ×ÅºÜÇ¿µÄÉ±ÉËÁ¦£¬ËüÃÇÊÇ
-Í¨¹ıÖ¸Áî´´Ôì³öÀ´µÄ¡£Òò´ËËüÃÇµÄ»¨·ÑÒ²
-·Ç³£°º¹ó£¬ÎŞ·¨´ó¹æÄ£Éú²ú£¬Ö»ÄÜÓÃÓÚ¹Ì
-ÊØÄãµÄ·ÀÏß¡£
+This kind of power from the
+Furnace Minecart has a strong
+lethality, they're created by
+instructions. Therefore they're
+also very expensive and cannot
+be mass produced. They can only
+be used as your last line of
+defense.
 
 [MINE_DESCRIPTION]
-¿ó³¡ÄÜÔÚ°×ÌìµÄÊ±ºò¸øÄãÌá¹©ºìÊ¯¡£
+The mine can provide you with
+redstones during the day.
 
-¿ó³¡ÊÇÓÉ¹¤ÒµµÄÍÚ¿ó»úĞŞ¸Ä¶øÀ´µÄ£¬ËüÃÇ
-ÓÉÌ«ÑôÄÜ¹©ÄÜ£¬²¢ÇÒÉèÖÃÁËÖ»ÍÚ¾òºìÊ¯¿ó
-µÄÉè¶¨¡£»°Ëµ¡­¡­ÄãÖ±½ÓÓÃÌ«ÑôÄÜ´´Ôì»ú
-ĞµÄÜ²»ĞĞÃ´£¡
+The mine is modified by
+industrial mining machines.
+They are powered by solar
+energy and set to mine only
+redstone mines. In other
+words... Can't you create
+mechanical energy directly
+from solar energy?
 
 [VILLAGER_DESCRIPTION]
-            ¿Óµù´åÃñÎªÄãÌá¹©Ò»Ğ©¹ØÓÚ
-            Æ÷ĞµµÄÖªÊ¶¡£
+            The Crazy Villager provides
+            you information about
+            contraptions.
 
-            ºÜÆæ¹ÖµÄÒ»¸öÈË£¬ËÆºõÕÆÎÕ
-            ×ÅËùÓĞÆ÷ĞµµÄÖªÊ¶¡£¶ÔÓÚĞÂ
-            Æ÷ĞµÒ²Ã»ÓĞ±íÏÖ³öÈÎºÎµÄÀ§
-            »ó¡£¾İËµËûÔø¾­ÊÇ¸öÑĞ¾¿»ú
-            ĞµÑ§µÄÍ¼Êé¹ÜÀíÔ±£¬ºóÀ´Ê¬
-            ½ç´óÕ½±¬·¢¾Í¿ªÊ¼À´ÕâÀïÁË¡£
+            This strange person seemingly 
+            knows everything about contraptions, 
+            and he doesn't have trouble 
+            understanding new contraptions 
+            either. Apparently he was a 
+            librarian studying mechanics who 
+            later came here after the outbreak 
+            of the Zombie War.
+            
+
+
 
 [PUMPKIN_WAGON_DESCRIPTION]
-ÄÏ¹ÏÂí³µÊÇºÍ¶¯Á¦¿ó³µÒ»ÑùµÄ·ÀÏß£¬µ«ÊÇ
-»á·¢¹â¡£
+Pumpkin Wagons are the same line
+of defense as Furnace Minecarts,
+but they glow.
 
-ÄÏ¹ÏÂí³µÒÀ¸½×ÅÁé»ê£¬ËûÃÇ¿ÊÍû»ñµÃ×ÔÓÉ
-¡£Òò´ËÔÚ½Ó´¥µ½ËÀÍöºó£¬ËüÃÇ±ã»á·É¿ìµÄ
-³å³öÈ¥£¬ÔÙÒ²²»»á»ØÀ´¡£
+
+The Pumpkin Wagon is attached
+to the soul, and they long for
+freedom. So when they come into
+contact with death, they'll rush
+out and never come back.
 
 [ORANT_DESCRIPTION]
-            Å·À¼ÌØÊÇ¾Ó×¡ÓÚÕâÆ¬ÕÓÔóµÄ
-            ÉñÃØÊõÊ¿¡£
+            Orant is a mystic warlock
+            who lives in this swamp.
 
-            Å·À¼ÌØ³öÉúÔÚÍòÊ¥½ÚÕâÒ»Ìì£¬
-            ËıÊÇÒ»Î»ÆÕÍ¨µÄÉñÃØÊõÊ¿¡£
-            Êµ¼ÊÉÏ£¬ËıµÄÉúÆ½·Ç³£¸´ÔÓ
-            £¬ËıÔø¾­ÊÇÒ»¸ö´øÓĞÁé»êµÄ
-            ÄÏ¹ÏµÆ¡£ÔÚËıµÃµ½ÏÂ½çÖ®ĞÇ
-            µÄÁ¦Á¿ºó¾Í±ä³ÉÁËÏÖÔÚµÄÑù
-            ×Ó¡£´Ó´ËËı±ãÓĞÁË¿ØÖÆÁé»ê
-            ¡¢´´Ôì¿Ö¾åÒÔ¼°¸øÓèËÀÎïÉú
-            ÃüµÄÄÜÁ¦¡£ÔÚºÍËıÏà´¦µÄÊ±
-            ºòÒª×¢Òâ£¬ËıÓĞÒ»Ğ©¾«ÉñÉÏ
-            µÄ¼²²¡¡£
+            Orant was born on
+            Halloween. She's just an
+            ordinary mystic warlock.
+            In fact, her life is very
+            complicated, she used to be
+            a pumpkin lantern with a
+            soul. After she got the
+            power of the Nether Star,
+            she became what she is now.
+            Since then she has the
+ability to control the soul, create
+fear, and give life to the dead. When
+you're talking her, remember that she's 
+not exactly sane.
 
-ËıÆäÊµºÜÏëÓĞÈËÄÜ¹»Àí½âËı¡£
+
+She just really wants someone to
+understand her.
 
 [MAGICANDY_DESCRIPTION]
-ÉñÆæÌÇ¹û»áÈÃ³ÔµôËüµÄÆ÷ĞµÓµÓĞ³¬¼¶µÄÁ¦
-Á¿¡£
+The Magicandy gives the contraption
+that eats it superpower.
 
-ÕâÍæÒâÊÇÔÚÆ÷ĞµÖĞ·Ç³£Á÷ĞĞµÄÒ»¿îÁãÊ³£¬
-¸ú·øÉä4ÀïÃæµÄºË×Ó¿ÉÀÖÒ»Ñù¡£Ã¿µ½ÍòÊ¥
-½Ú¼Ò¼Ò»§»§µÄÆ÷Ğµ¶¼»áÏòÃÅÀïÃæµÄÈËÒªÌÇ
-£¬¾ÍÁ¬½©Ê¬ÃÇ¶¼²ÎÓë½øÈ¥ÁË¡£
+This gadget is a very popular
+snack for the contraptions,
+like the Nuka-Cola in Fallout 4.
+Every Halloween family's contraptions
+would ask the people from door to
+door for sugar, even the zombies are
+involved.
 
 [COFFIN_DESCRIPTION]
-¹×²Ä»á×èµ²ÄãË®Æ½·¢ÉäµÄ×Óµ¯£¬²¢ÔÚ¹×²Ä
-¸Ç±»´İ»Ùºó³öÏÖÒ»Ö»½©Ê¬¡£µ±ÔÚ×îºóÒ»²¨
-Ê±£¬»á³öÏÖ¹×²Ä¸Ç½©Ê¬¡£
 
-ÕâĞ©¹×²ÄÊÇÅ·À¼ÌØ¶éÂäµÄÕÉ·òµÂÈğÇ°À´ÕĞ
-ºôÀ´·ÃÕßµÄ¡£
+The coffin blocks your horizontally
+fired bullets and a zombie appears
+after the coffin cover is destroyed.
+At the final wave, Coffin Lid Zombies
+will be summoned from Coffins.
+
+The coffins came from Orant's fallen
+husband, Derry Digital. They were 
+made to greet visitors.
 
 [COFFIN_LID_ZOMBIE_DESCRIPTION]
-¹×²Ä¸Ç½©Ê¬»áÔÚ×îºóÒ»²¨´Ó¹×²ÄÖĞ³öÏÖ¡£
-ËûÃÇµÄ¹×²Ä¸Ç¸øËûÃÇÌá¹©ÁËÇ¿Á¦µÄ·ÀÓù¡£
 
-ÕâĞ©¿ÉÁ¯µÄ¼Ò»ï±»°²ÅÅÔÚ¹×²ÄÀï¶È¹ıÒ»Éú¡£
+Coffin-covered zombies emerge from
+the coffin in the final wave. Their
+coffin covers provides them with
+strong defense.
+
+These poor guys were arranged to spend
+their lives in coffins.
 
 [ALMANAC_DESCRIPTION]
-Í¼¼ø»á½«Äã»ñµÃ»ò¼û¹ıµÄËùÓĞ¶«Î÷ÊÕÂ¼Æğ
-À´¡£
+The Almanac contains everything you
+have acquired or seen.
 
-ÓµÓĞÉñÆæÁ¦Á¿µÄÊé£¬ËÆºõÄÜÁ¢Âí¸ø³öËù¼û
-µ½ÎïÌåµÄ´ğ°¸¡£Ã²ËÆºÍSCPÓĞµã¹ØÏµ£¬²»¹ı
-±ÈÆğ±»ÊÕÂ¼Õâ¶«Î÷»¹ÊÇÄãÁô×Å°É¡£
+A book with magical powers seems to be
+able to give immediate answers to what
+you see. Looks like it has something to
+do with SCP, but you should keep it
+compared to being included.
 
 [FRANKENSTEIN_DESCRIPTION]
-ÄãËù¼ûµ½µÄÕâ¸öÊ¬¿é¶ñÄ§¾ÍÊÇµÂÈğÁé»êµÄ
-»¯Éí¡£
+The corpse demon you see is the
+incarnation of Derry's soul.
 
-ÎÒÃÇÌáµ½¹ıÅ·À¼ÌØËıµÄÕÉ·òµÂÈğ¶Ô°É£¿Æä
-ÊµËûÔç¾ÍÒÑ¾­Èë¹×ÁË¡£ÔÚËû×Ô¼º´´ÔìµÄÓÃ
-À´ÊØÎÀ´å×ÓµÄ»úÆ÷¡ª¡ªÌú¿şÀÜÊ§¿Øºó£¬ÔÚ
-Ò»¸ö±©·çÓêÒ¹ÓëÆäÍ¬¹éÓÚ¾¡¡­¡­ºÜÏñ¿ÆÑ§
-¹ÖÈËµÄ¾çÇé°É£¿ËûÃÇÒ»¼ÒÆäÊµ±»Ä§ÉñºÕÈô
-²©Èğ¶÷ÏÂ´ïÁË×çÖä¡ª¡ª±Ø¶¨»á±»×Ô¼ºËù´´
-Ö®ÎïÉ±ËÀ¡£
-
+We mentioned Orant's husband, Derry
+Digital, right? In fact, he was
+already in the coffin. After his
+creation, a machine to protect villages
+called the Iron Golem, went out of
+control, they died together at a stormy
+night. Just like the story of
+Frankenstein isn't it? Actually, the
+Digital family had been cursed by
+Herobrine the demon: they shall be killed
+by their own creations.
 
 [DREAM_KEY_DESCRIPTION]
-ÃÎ¾³Ö®³×ÔÊĞíÄã´ò¿ªÍ¨ÍùÃÎ¾³ÊÀ½çµÄ´óÃÅ¡£
+The Dream Key allows you to open the
+door to the world of dreams.
 
-¶ÔÃ¿¸öÈËÀ´ËµÃÎ¶¼ÔÙÊìÏ¤²»¹ıÁË¡£È»¶øÄã
-ÖªµÀÅ·À¼ÌØËûÃÇËùÔÚÊÀ½çµÄÃÎ¾³ÊÀ½çµÄÑù
-×ÓÊÇÊ²Ã´Âğ£¿ÆäÊµÎÒÃÇÒÑ¾­ÖªµÀÁË¡ª¡ªÄÇ
-¸öµØ·½È«ÊÇ·½ĞÎµÄ£¬·½¿éÃ»ÓĞÖØÁ¦£¬ÆæĞÎ
-¹Ö×´µÄÉúÎï£¬ÓÀ¶¯»ú¡­¡­¾ÍÊÇÕâÃ´Ò»¸ö»Ä
-µ®¿ÉĞ¦µÄµØ·½¡ª¡ªÄÑµÀÕâ²»ÊÇÃÎÃ´£¿
+Dreams are familiar to everyone. But
+do you know what Orant's dream world is
+like? In fact, we already know - that
+place is all squares, there is no
+gravity in the squares, strange
+creatures, perpetual motion... such a
+ridiculous place - isn't this a dream?
 
 [NYAN_CAT_DESCRIPTION]
-²ÊºçÃ¨ÄÜ¹»ÃÈËÀËùÓĞÅö¼ûËüµÄ½©Ê¬¡£
+The rainbow cat can slay all zombies
+that meet it.
 
 NyanNyanNyanNyanNyanNyanNyanNyanNyan
 NyanNyanNyanNyanNyanNyanNyanNyanNyan
@@ -935,137 +1705,538 @@ NyanNyanNyanNyanNyanNyanNyanNyanNyan
 NyanNyanNyanNyanNyanNyanNyanNyan~
 
 [BOAT_ZOMBIE_DESCRIPTION]
-´¬½©Ê¬ÄÜ¹»¸¡ÔÚË®ÉÏ×÷Õ½¡£
 
-Ö±½Ó°Ñ×Ô¼ºÉí×Ó´©ÔÚ´¬ÉÏÕæµÄ²»»áÂ©Ë®Ã´£¿
-Å¶£¬ÎÒ²îµãÍüÁËÕâÊÇÃÎÁË¡£
+Boat Zombies can float on water.
+
+Does putting a body directly through
+the boat like that really not leak?
+Of course I won't grunt.
 
 [LUCID_DREAM_DESCRIPTION]
-ÇåÃ÷ÃÎµÄ¾Ş´óÄ§Á¦»áÈÃÆ÷Ğµ±¬·¢¡£
+The Lucid Dream will make the
+contraption burst with superpower.
 
-Õâ¶«Î÷ÊÇ¶ßÀ´ßäÊÖÉÏµÄÄÇÒ»¶Ñ£¬ÄãĞÅÃ´£¿
-²»ĞÅ£¿ºÃ°É¡£²»¹ÜÄãĞÅ²»ĞÅÎÒ·´ÕıĞÅÁË¡£
-Äãµ½µ×ĞÅ²»ĞÅ£¿£¡ËãÁËÄã²»ĞÅ¾ÍËãÁË¡£
+Do you believe that this stuff is in
+Doremy's hands? No? Ok.
+Believe it or not, I believe it
+anyway. Do you believe it?!
+Forget it if you don't believe it.
 
 [DOREMY_SWEET_DESCRIPTION]
-                      ¶ßÀ´ßä¡¤ËÕÒÁÌØ
-                      ÊÇ¾Ó×¡ÔÚÃÎ¾³µÄ
-                      õøÑı¹Ö¡£
+                      Doremy Sweet is
+                      a baku
+                      (dream-devouring
+                      youkai) living
+                      in the Dream
+                      World.
 
-                      ÃÎ¾³µÄÊØ»¤Õß£¬ÊØ
-                      »¤×ÅÇåÃ÷ÃÎµÄÃØÃÜ£¬
-                      ÓµÓĞÊ³ÃÎºÍÔìÃÎµÄ
-                      ÄÜÁ¦¡£ºÍÔÂ¶¼µÄÏ¡
-                      ÉñÌ½Å®ÊÇÅóÓÑ¹ØÏµ£¬
-                      ²¢´´ÔìÁËÎ±ÔÂ¶¼À´
-ÃÔ»óÈëÇÖÕß¡££¨ËäÈ»ºóÀ´»¹ÊÇ·ÅÁéÃÎËıÃÇÈ¥
-ÕæÔÂ¶¼ÁË¡­¡­£©ËÆºõ×î½üÔÚÎª·½¿éÒì±äµÄÊÂ
-¶ø·³ÄÕ¡£
+                      The guardian of
+                      dreams, guarding
+                      the secrets of 
+                      Lucid Dreams, has
+                      the ability to eat
+and make dreams. She and Kishin are
+friends, and created a false
+Moon to confuse the invaders.
+(Although later they dreamed to have
+gone to the real Moon...) It seems that
+they have recently been troubled by the
+Block Invasion.
 
 [BLINDNESS_DESCRIPTION]
-ÖÂÃ¤ÊÇ³öÏÖÔÚÃÎ¾³ÊÀ½çµÄºÚ°µ×çÖä¡£ËüÄÜ
-ÈÃÄãÔİÊ±ÎŞ·¨Ê¶±ğ¹ØÓÚÄã×Ô¼ºµÄËùÓĞĞÅÏ¢¡£
+Blindness is the dark curse that
+appears in Dream World. It makes
+you temporarily unable to identify
+all the information on-screen.
 
-×Ô´Ó·½¿éÒì±ä¿ªÊ¼£¬¶ßÀ´ßä¾Í¾­³£¸Ğµ½¿´
-²»Çå¶«Î÷£¬¶ÁÊéµÄÊ±ºòÑÛÇ°×ÜÊÇÒ»Æ¬Ä£ºı¡£
-Æğ³õËıÃ»ÓĞÔÚÒâ£¬ÒÔÎªÊÇÃÎ¾³µÄ¹ØÏµ¡£¿É
-ÊÇºóÀ´Ö¢×´Óú¼ÓÑÏÖØ£¬Ëı²ÅÒâÊ¶µ½£¬ÓĞÒ»
-¹ÉĞ°¶ñÁ¦Á¿ÈëÇÖÁË¡£
+Since the beginning of the Block
+Incident, Doremy has often felt
+that she can't see clearly, and
+her eyes are always blurred out
+when reading. At first she didn't
+care and thought it was just part
+of the dreams. But the symptoms
+worsened, and she realized
+that an evil force had invaded.
 
 [BLOCK_INCIDENT_DESCRIPTION]
-·½¿éÒì±äÊÇ´óÁ¿·½¿éÉúÎïÈëÇÖ»ÃÏëÏçµÄÒì
-±ä¡£
+The Block Incident is an invasion
+in which a large number of cube
+creatures invade Gensokyo.
 
-·½¿éÒì±ä¿ªÊ¼ÓÚ´åÃñÒ»ĞĞÈËÀ´µ½ÃÎ¾³ÊÀ½ç
-Ç°Ê®Ò»ÌìÊ±¡£ÈëÇÖ»ÃÏëÏçµÄÉúÎï´ó²¿·ÖÊÇ
-Ğ©¶ÔÈËµĞ¶ÔµÄÉúÎï£¬Èç½©Ê¬¡¢÷¼÷Ã¡¢Ö©Öë
-µÈ¡£ËÆºõÕâĞ©ÉúÎï²»ÅÂµ¯Ä»£¬Òò´ËÁ¬ÉñÉç
-µÄÎ×Å®Ò²Ê®·Ö¿àÄÕ¡£
+The incident began when the
+villagers and their parties came to
+Dream World eleven days ago. Most
+of the creatures that invade Fantasy
+Town are hostile creatures, such as
+zombies, skeletons, spiders, etc. It
+seems that these creatures aren't
+afraid of spell cards, so even the
+shrine maidens are very distressed.
 
 [ENDER_CHEST_DESCRIPTION]
-Õâ¸öÏä×Ó±¾À´²»ÊÇºÜÔ¸Òâ±»×ö³ÉÒªÓëÆäËû
-Ïä×Ó¹²ÓÃ¿Õ¼äµÄÄ©Ó°Ïä£¬µ«ÊÇËüÃ¿Ìì¶¼¿É
-ÒÔ²Î¼ÓÒ»³¡Ãâ·ÑµÄÏÂÎç²è£¬ËùÒÔËü´ğÓ¦
-ÁË¡£
+This chest was not very willing to be
+made into an Ender Chest to share
+space with other chests, but it was
+offered with a free afternoon tea
+party every day, so it agreed.
 
-                        ¡ª¡ª×÷¼Ò¹âÀë
+                     â€”â€”Writer Guangli
 
 [NYANGHTMARE_CAT_DESCRIPTION]
-Ø¬ÃÎÃ¨»á´ÌËÀËüÃÇËùºŞµÄÒ»ÇĞ¡£
+Nyanghtmare Cats will stab everything
+they hate.
 
-¡°ÎÒºŞÄã¡£¡±
+"I hate you."
 
 [NIGHTMARE_DESCRIPTION]
-ÃÎ÷ÊÍ³ÖÎ×Å¿Ö²ÀµÄØ¬ÃÎ¡£
+The Slenderman rules the terrifying
+nightmare.
 
-Ã»ÓĞÈËÖªµÀËû´ÓÄÄÀïÀ´£¬Ò²Ã»ÓĞÈËÖªµÀËû
-ÈçºÎÀ´µ½µÄ¡£ËûµÄÒ»ÇĞ¶¼ÊÇÒ»¸öÃÕ£¬Ã»ÓĞ
-ÈËÖªµÀÈÎºÎ¹ØÓÚËûµÄÊÂÇé¡ª¡ª³ıÁËËû²ĞÈÌ
-µÄÉ±ÈËÊÖ¶Î¡£
+This Nightmare, wandering in a
+non-existent world, foresaw the
+anomaly, so he asked the
+mastermind behind the
+anomaly to release him and
+cooperate with him.
 
 [TOKIKO_DESCRIPTION]
-                      ÖìğØ×ÓÊÇÏ²»¶¿´
-                      ÊéµÄÖìğØÑı¹Ö¡£
+                      Tokiko is an
+                      ibis youkai who
+                      likes to read
+                      books.
                       
-                      ÈıÄêÇ°ÒòÎªÁØÖ®
-                      ÖúµÄÔ¼¶¨¶ø¿´ÊØ
-                      ÁØÖ®ÖúµÄµê¡ª¡ª
-                      ÏãÁØÌÃ¡£È»¶øËû
-                      È´Ò»Ö±Ã»ÓĞ»ØÀ´¡£
-                      ¿ÉÁ¯µÄĞ¡ÄñÖ»ÄÜ
-                      Ò»Ö±±»À§ÔÚ¡°Ô¼
-                      ¶¨¡±Õâ×ùÌúÁıÖĞ¡£
+                      Three years ago,
+                      because of
+                      Rinnosuke's
+                      agreement, she
+                      guarded
+                      Rinnosuke's shop -
+                      Kourindou. He
+                      never returned.
+The poor bird can only be trapped in
+the iron cage of the "promise".
 
 [MISSING_OF_RINNOSUKE_DESCRIPTION]
-              ÁØÖ®ÖúÉù³ÆÒªÈ¥Íâ½ç£¬È»
-              ¶øÈ´Ò»Ö±Ã»ÓĞ»ØÀ´¡£
+                    Rinnosuke Morichika
+                    claimed to go
+                    outside, but never
+                    returned.
                       
-              ÈıÄêÇ°ËûÁôÏÂÁËÒ»ÕÅÖ½Ìõ£¬
-              ÈÃÖìğØ×Ó¿´ÊØËûµÄµê¡£Ö®
-              ºó±ãÒ»Ö±Ã»ÓĞ»ØÀ´¡£ÈËÃÇ
-              ±ã³Æ¡°ÁØÖ®Öú´ó¸ÅµÄÈ·ÊÇ
-ËÀÁË¡£¡±¡£ÉõÖÁ»³ÒÉËû¾ÍÊÇÕâ³¡Òì±äµÄÖ÷
-Ä±¡£
-
-[HORIWAKA_RAIKO_DESCRIPTION]
-Ü¥´¨À×¹ÄÊÇÓÉ¹Ä±ä»¯³ÉÈËµÄ¸¶É¥Éñ¡£
-
-Òì±ä·¢ÉúºóËıÒ²Ã»ºÃµ½ÄÄÀïÈ¥£¬ÊÖÎŞ´çÌú
-µÄËıÖ»ÄÜÌÓ±ÜÄÇĞ©²»ÅÂµ¯Ä»µÄ¹ÖÎï¡£²»¹ı
-¿´ÆğÀ´ËıµÄÈ·ÊÇÕÒ¶ÔÈËÁË¡£
+                    Three years ago he
+                    he left a note to
+let Tokiko guard his shop. He has never
+returned since. People say "Rinnosuke
+probably died." He was even
+suspected to be the mastermind of the
+anomaly.
 
 [SKULL_CHARIOT_DESCRIPTION]
-Í·Â­Õ½³µÊÇµØÓü¾ü¶ÓµÄ²úÎï¡£
+The skull chariot is a product of the
+Hell Army.
 
-µØÓüÀïµÄ¾ü¶ÓÍùÍù»á¸îÏÂµĞÈËµÄÍ·Â­£¬¹Ì
-¶¨ÔÚÒ»¸öĞ¡³µÀï£¬È»ºóÌ§ÉÏÇ°Ïß£¬Æğµ½Íş
-ÏÅµĞÈËµÄµÄ×÷ÓÃ¡£ÕâÍæÒâÓĞÊ±ºò»¹ÕæµÄÅÉ
-ÉÏÓÃ³¡¡£
+The Hell Army often cuts off the
+enemy's head, fixes it in a small car,
+and then lifts it to the front to play
+a role in intimidating the enemy. This
+stuff sometimes comes in handy.
 
 [UCHIDENOKODUCHI_DESCRIPTION]
-Íò±¦é³µÄÄ§Á¦ÄÜ¹»ÈÃÆ÷Ğµ±¬·¢¡£
+The Uchideasdfghjkl- (just call it
+Miracle Mallet) makes your contraption
+burst with superpower.
 
-Õâ¸öÊÇÏ÷Èõ°æµÄ£¬²»È»Æ÷Ğµ¾Í¶¼³É¸¶É¥Éñ
-ÁË¡­¡­
+This is the nerfed version, otherwise
+the contraption would've blown itself
+up...
+
+[RUMOUR_CANDLE_DESCRIPTION]
+A Rumour Candle is a magical candle,
+and the smoke it produces will
+activate Steve's hidden power.
+
+A candle given to Steve by Cuerzor.
+The source is unknown, the principle
+is unknown, and the entire object is
+an unsolved mystery. Every time the
+candle is lit, Steve feels like
+shouting quotes like "OBJECTION!",
+"HOLD IT!" or "TAKE THAT!", though 
+he's mostly kept it in check.
+
+[WITHER_DESCRIPTION]
+The Wither symbolizes the end of life.
+
+Wither is a seal used by the Nether to
+imprison the demon's soul, and is used as
+the strongest weapon. The withering breath
+of the Wither will wither any vitality
+around it, and the existence of the wither
+armor will prevent it from being killed by
+long-ranged attacks, resulting countless
+lives to die beside him. The light from
+the wither comes from the radiation of the
+Nether Star, but unlike the demon, the
+light comes from the demon itself.
+
+[BALLISTA_DESCRIPTION]
+A Ballista fires a crossbow and
+sprints forward after your line of
+defense is broken.
+
+A highly lethal ballista that serves
+as your ultimate line of defense.
+Fired crossbows are highly lethal
+and can penetrate while killing
+most enemies.
+
+...So why fire a crossbow when the
+ballista itself already killed
+everything when sprinting?
+
+[SPAWNER_DESCRIPTION]
+The spawner will spawn a zombie
+when a large wave of enemies
+approaches.
+
+The spawner appears in front of
+Myouren Temple's gate. When the
+monster's power increases, it'll
+generate an ordinary zombie. How
+this happens is unknown.
+
+[SPAWNER_DESCRIPTION_NEW]
+The spawner will spawn a zombie
+when a large wave of enemies
+approaches.
+
+A specially mutated shadow cell,
+formed a spawner filled with
+rumour magic and zombie flesh.
+When the giant was killed for the
+first time, the meat pieces split
+around the world. The shadow cells
+in the body also flew with them to
+various graves, and formed spawners
+with zombies, skeletons, or spiders
+in them. It became a so-called
+dungeon.
+
+The spawner absorbs the desires of
+people to generate new creatures.
+
+[SPIRIT_DESCRIPTION]
+The divine spirit is a lump of
+desire, and its magic will let the
+contraption enter the spirit world.
+
+The spirit comes from the desire of
+the human heart, but also has
+incredible magic. Since the
+beginning of this incident, a large
+number of spirits suddenly appeared
+at the site of the Myouren Temple
+and the monsters began to invade
+the place.
+
+[NEWSPAPER_THEIF_DESCRIPTION]
+Click the picture for details.
+
+P.S. You do not need to understand
+the text.
 
 [REVERSE_SATELLITE_DESCRIPTION]
-·´ÔòÎÀĞÇ»áÈÃÄãµÄÊÓÒ°µßµ¹¡£
+Reverse Satellites can turn
+your entire playfield upside
+down.
 
-²»ÖªµÀ´ÓÄÄ¶ùÆ®À´µÄÎÀĞÇ£¬ÉÏÃæËÆºõÓĞÕı
-Ğ°µÄÓ°×Ó¡£¹¤ÒÕÃ²ËÆÀ´×ÔÓÚµØÓüµÄºÚ¿Æ¼¼
-ÖÆÔì¹¤½³Ö®Ò»Ê·µÙ·ÒÒ¯¡£
+I don't know where the
+satellites came from, there
+seems to be Seija's shadow on
+them. It seems to be crafted by
+one of the Black Tech
+Manufacturer craftsmen, Grandpa
+Steve, from Nether.
+
+It is said that the idea came
+from Emblem's proud "satellite"
+technology.
+
+[HORIWAKA_RAIKO_DESCRIPTION]
+Raiko Horikawa is a tsukumogami, 
+transformed from a taiko drum.
+
+Things didn't go well for her after
+the Block Incident, she was
+defenseless. She barely escaped
+those monsters who aren't afraid of
+spell cards, but it looks like she
+did find the right person.
+
+[WAKASAGIHIME_DESCRIPTION]
+                Wakasagihime is a
+                mermaid youkai
+                living in the
+                misty lake.
+		
+                A member of the
+                grassroots youkai
+                network, her
+                abilities become
+                stronger in water.
+                Imagine her as a
+                mermaid Pok*mon,
+                water type...
+                Wait...
+
+[CUERZOR_DESCRIPTION]
+                Cuerzor, the leader
+                of the Hell Knights,
+                came to Gensokyo to
+                investigate the
+                mystery of the
+                army's loss.
+
+                An outsider who came
+                to Gensokyo to
+                investigate the
+                mystery of the
+                disappearance of his
+                army. He can
+                manipulate
+                electricity, so his
+                sword is silver. At
+                the same time, a
+                circle of copper wire
+                is tied to his right
+                arm to generate
+                magnetic force. There
+                are also magnets
+                on the front and back
+                of the glove.
+
+[SEKIBANKI_DESCRIPTION]
+                Sekibanki is a 
+                rokurokubi (youkai
+                with extendable necks)
+                disguised as a human
+                living in the Human
+                Village.
+
+                A member of the
+                grassroots youkai
+                network, can make her
+                head fly and duplicate
+                it at the same time...
+                Perhaps her own
+                character lies in
+                the heads?
+
+[KIJIN_SEIJA_DESCRIPTION]
+(Ë™sÇÉ”É¹oÉŸ ÇlqÉlloÉ¹Ê‡uoÉ”un Êq pÇsÉ¹ÇÊŒÇÉ¹ sá´‰
+Êooq ÇÆƒÉd sá´‰É¥â”´)
+
+Ë™ÇÉ¯á´‰Ê‡ sá´‰É¥Ê‡ uá´‰ÉÆƒÉ Ê‡É¹ÉÊ‡s ÉuuoÆƒ ÇÉ¹ns É¹oÉŸ
+s,Ê‡I Ë™uÊop É¹ÇÉ¥ Ê‡unÉ¥ oÊ‡ oÊÊosuÇ×¤ uá´‰
+ÇuoÊÉ¹ÇÊŒÇ É¹oÉŸ pÇllÉÉ” É¥É”á´‰É¥Ê 'Ê‡uÇÉ¯ÇÊŒoÉ¯ Æƒá´‰q
+É sÉÊ ÇÉ¹ÇÉ¥Ê‡ ÇÉ”uO
+
+Ë™Êlá´‰É¹ÉÉ¹Ê‡uoÉ” Ê‡É”É puÉ Êuá´‰É¥Ê‡ oÊ‡ pá´‰És ÇÉ¹É
+ÉÉ¾á´‰ÇS uá´‰É¾á´‰Ê ÇÊá´‰l nÊÉÉ¾ouÉÉ¯âˆ€
+
+[IMAIZUMI_KAGEROU_DESCRIPTION]
+                Kagerou Imaizumi is a
+                werewolf who lives in
+                the Bamboo Forest of
+                the Lost.
+                
+                A member of the
+                grassroots youkai
+                network, transforms
+                into a wolf on a full
+                moon night. Distressed
+                by frequent hair loss.
+                Particularly annoyed
+                by others talking about
+                whether she could be
+                Elon Musk, or a
+                catgirl... or both.
+
+[TORAMARU_SHOU_DESCRIPTION]
+Toramaru Shou is a tiger youkai and a
+disciple of the god Bishamonten.
+
+The power of Bishamoten's disciples is
+the ability to collect treasure. Due to
+an anomaly in the ruins underneath the
+Myouren Temple, Toramaru and Nazrin came
+to Steve and others for help.
+
+[NAZRIN_DESCRIPTION]
+Nazrin is a mouse youkai and a
+disciple of the god Bishamonten.
+
+Torumaru's disciples, being disciples
+of Bishamonten himself, have the
+ability to search for things. For
+those who often lose things, this
+ability helps (laughs).
+
+[TOYOSATOMIMI_NO_MIKO_DESCRIPTION]
+                Toyosatomimi no
+                Miko is a Taoist
+                saint, training to
+                attain immortality.
+
+                Having the ability
+                to listen to ten
+                people at the same
+                time, she has
+                been regarded as
+                a saint since
+childhood. However, she wasn't
+satisfied with the limited lifespan
+of human beings, and secretly
+believed in Taoism in order to be
+immortal, later became a shikaisen.
+
+There are some contradictions with
+Byakuren, but in order to prevent the
+further expansion of the anomaly, she
+set off to go to the site of her
+former spiritual temple and fight
+those monsters.
+
+[MONONOBE_NO_FUTO_DESCRIPTION]
+Mononobe no Futo is a shikaisen.
+
+Has the ability to manipulate feng
+shui. In the past religious war, she
+betrayed the Mononobe clan and
+colluded with the Soga clan. After
+that, she became a shikaisen with
+Miko. Of course it is also a good
+thing for her to become undead...
+
+[SOGA_NO_TOZIKO_DESCRIPTION]
+                Soga no Toziko
+                is a ghost who
+                failed to become
+                a shikaisen.
+
+                Has the ability to
+                cause lightning.
+                In preparation to
+                become a shikaisen,
+                Tojiko set up a jar
+to preserve her spirit in. However,
+Futo swapped the jar with an unfired
+one, which quickly decayed, causing
+Tojiko to become a ghost instead.
+She doesn't seem to mind that though.
+
+(Cuerzor also has the ability to
+generate electricity.)
+
+[KAKU_SEIGA_DESCRIPTION]
+Kaku Seiga is a "wicked" hermit with
+the ability to pass through walls.
+
+She had been interested in Taoism
+since she was a child. When she came
+to Japan, she persuaded Miko to
+believe in Taoism, and made her a
+shikaisen. They both later arrived
+in Gensokyo.
+
+Being able to control zombies with
+magic, she now acts as a secret spy
+to detect enemy intelligence.
+
+[KIRISAME_MARISA_DESCRIPTION]
+                Kirisame Marisa is
+                an ordinary human
+                magician.
+
+                She and Reimu often
+                went out to solve
+                the incident, but
+                in this one, the
+                monsters cannot be
+                damaged by spell
+cards. Therefore, the spell card
+rule of Gensokyo was temporarily
+broken, and Marisa also had a
+headache.
+
+She has helped Rinnosuke for many
+years, so this time Rinnosuke's
+disappearance and abnormality made
+her suffer. Although by the looks
+she seemed to have lost hope for
+Rinnosuke, but in fact she is
+looking forward to the day when he
+can return.
+
+[HIEDA_NO_AKYUU_DESCRIPTION]
+Hieda no Akyuu is the ninth in a
+long chain of reincarnations of
+the "Child of Miare", and is now
+the current one.
+
+For each reincarnation of the Child
+of Miare, the same soul is born
+into a different body, and the memory
+after each rebirth will be inherited
+but incomplete. The memory ability of
+her predecessors is relatively weak, 
+she often stays in the Hieda family
+and rarely goes out.
+
+Special emphasis: has a short
+lifespan, cannot live more than 30
+years. (ungrateful)
+
+[MIYAKO_YOSHIKA_DESCRIPTION]
+Miyako Yoshika is an ancient Jiang
+Shi (zombie) manipulated by Kaku
+Seiga.
+
+Has the ability to swallow anything
+(similar to Gravitational Bomb and
+Devourer x1), and her brain can't
+remember anything because of
+decomposition. If you put a talisman
+on your forehead, you will act
+accordingly to what is written on it.
+
+Because she's a Jiang Shi, she doesn't
+know pain or fatigue.
+
+[FUTATSUIWA_MAMIZOU_DESCRIPTION]
+Futatsuiwa Mamizou is a Bake-danuki
+(youkai form of a raccoon species) from
+the Outside World.
+
+Has the ability to disguise things and 
+herself (like the command block),
+but her tail is exposed when transforming,
+so it's not perfect (like the command block).
+
+But this anomaly has nothing to do with
+her (like the command block).
 
 [COST]
-»¨·Ñ
+ME Cost
 
 [WAIT_TIME]
-ÀäÈ´Ê±¼ä
+Recharge
 
 [WAIT_TIME_SHORT]
-¶Ì
+Fast
 
 [WAIT_TIME_LONG]
-³¤
+Slow
 
 [WAIT_TIME_VERY_LONG]
-ºÜ³¤
+Very Slow
